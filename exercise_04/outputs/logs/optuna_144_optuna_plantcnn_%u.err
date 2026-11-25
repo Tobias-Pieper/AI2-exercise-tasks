@@ -1,0 +1,39 @@
+[I 2026-11-17 18:36:56,243] A new study created in memory with name: no-name-20fbf84f-d644-4923-961d-c8a435bc4fc3
+[W 2026-11-17 18:36:56,719] Trial 0 failed with parameters: {'learning_rate': 0.00010888295874982015, 'dropout': 0.6788574083970949, 'batch_size': 16} because of the following error: FileNotFoundError(2, 'No such file or directory').
+Traceback (most recent call last):
+  File "/opt/conda_envs/course_env/lib/python3.10/site-packages/optuna/study/_optimize.py", line 206, in _run_trial
+    value_or_values = func(trial)
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/optuna_search.py", line 118, in <lambda>
+    lambda trial: objective(trial, base_config),
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/optuna_search.py", line 90, in objective
+    val_accuracy = train_and_evaluate(config) #trains model with optunas suggested values + checks validation
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/src/train.py", line 115, in train_and_evaluate
+    train_dataset = PlantWildDataset(
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/src/dataset.py", line 19, in __init__
+    d for d in os.listdir(root_dir)
+FileNotFoundError: [Errno 2] No such file or directory: 'data/plantwild/train'
+[W 2026-11-17 18:36:56,720] Trial 0 failed with value None.
+Traceback (most recent call last):
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/optuna_search.py", line 172, in <module>
+    main(args.config)
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/optuna_search.py", line 117, in main
+    study.optimize(
+  File "/opt/conda_envs/course_env/lib/python3.10/site-packages/optuna/study/study.py", line 502, in optimize
+    _optimize(
+  File "/opt/conda_envs/course_env/lib/python3.10/site-packages/optuna/study/_optimize.py", line 68, in _optimize
+    _optimize_sequential(
+  File "/opt/conda_envs/course_env/lib/python3.10/site-packages/optuna/study/_optimize.py", line 165, in _optimize_sequential
+    frozen_trial_id = _run_trial(study, func, catch)
+  File "/opt/conda_envs/course_env/lib/python3.10/site-packages/optuna/study/_optimize.py", line 263, in _run_trial
+    raise func_err
+  File "/opt/conda_envs/course_env/lib/python3.10/site-packages/optuna/study/_optimize.py", line 206, in _run_trial
+    value_or_values = func(trial)
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/optuna_search.py", line 118, in <lambda>
+    lambda trial: objective(trial, base_config),
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/optuna_search.py", line 90, in objective
+    val_accuracy = train_and_evaluate(config) #trains model with optunas suggested values + checks validation
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/src/train.py", line 115, in train_and_evaluate
+    train_dataset = PlantWildDataset(
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_04/src/dataset.py", line 19, in __init__
+    d for d in os.listdir(root_dir)
+FileNotFoundError: [Errno 2] No such file or directory: 'data/plantwild/train'

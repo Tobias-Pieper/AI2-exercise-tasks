@@ -1,0 +1,14 @@
+[I 2026-11-17 19:00:56,274] A new study created in memory with name: no-name-f4619581-39fa-4ab7-a0d3-94e7a44ba45a
+/opt/conda_envs/course_env/lib/python3.10/site-packages/torch/utils/data/dataloader.py:624: UserWarning: This DataLoader will create 4 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+[I 2026-11-17 19:04:14,555] Trial 0 finished with value: 0.3742478941034898 and parameters: {'learning_rate': 0.0009189535739017931, 'dropout': 0.5574516248540677, 'batch_size': 64}. Best is trial 0 with value: 0.3742478941034898.
+[I 2026-11-17 19:07:31,850] Trial 1 finished with value: 0.394705174488568 and parameters: {'learning_rate': 0.0042825617466483714, 'dropout': 0.24879744485155098, 'batch_size': 32}. Best is trial 1 with value: 0.394705174488568.
+[I 2026-11-17 19:10:52,498] Trial 2 finished with value: 0.4127557160048135 and parameters: {'learning_rate': 0.00062875268323732, 'dropout': 0.3400984304385176, 'batch_size': 16}. Best is trial 2 with value: 0.4127557160048135.
+[I 2026-11-17 19:14:10,833] Trial 3 finished with value: 0.3766546329723225 and parameters: {'learning_rate': 0.0014979647410168213, 'dropout': 0.4719710059786405, 'batch_size': 64}. Best is trial 2 with value: 0.4127557160048135.
+[I 2026-11-17 19:17:30,741] Trial 4 finished with value: 0.34657039711191334 and parameters: {'learning_rate': 5.719413896899574e-05, 'dropout': 0.2141112363778882, 'batch_size': 16}. Best is trial 2 with value: 0.4127557160048135.
+/home/hswts130374/AI2-exercise-tasks/exercise_04/optuna_search.py:151: ExperimentalWarning: optuna.visualization.matplotlib._optimization_history.plot_optimization_history is experimental (supported from v2.2.0). The interface can change in the future.
+  ax = plot_optimization_history(study)
+/home/hswts130374/AI2-exercise-tasks/exercise_04/optuna_search.py:155: ExperimentalWarning: optuna.visualization.matplotlib._param_importances.plot_param_importances is experimental (supported from v2.2.0). The interface can change in the future.
+  ax = plot_param_importances(study)
+/home/hswts130374/AI2-exercise-tasks/exercise_04/optuna_search.py:159: ExperimentalWarning: optuna.visualization.matplotlib._parallel_coordinate.plot_parallel_coordinate is experimental (supported from v2.2.0). The interface can change in the future.
+  ax = plot_parallel_coordinate(study)

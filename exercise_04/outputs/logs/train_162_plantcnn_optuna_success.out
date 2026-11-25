@@ -1,0 +1,201 @@
+Loaded config from: config.yaml
+Using device: cuda
+    Batch [10/183] Loss: 2.7188
+    Batch [20/183] Loss: 2.5173
+    Batch [30/183] Loss: 1.9001
+    Batch [40/183] Loss: 1.9317
+    Batch [50/183] Loss: 2.1478
+    Batch [60/183] Loss: 2.0689
+    Batch [70/183] Loss: 1.4995
+    Batch [80/183] Loss: 1.8278
+    Batch [90/183] Loss: 2.0565
+    Batch [100/183] Loss: 1.7480
+    Batch [110/183] Loss: 1.6560
+    Batch [120/183] Loss: 1.6728
+    Batch [130/183] Loss: 1.6135
+    Batch [140/183] Loss: 1.7937
+    Batch [150/183] Loss: 2.1463
+    Batch [160/183] Loss: 2.1427
+    Batch [170/183] Loss: 1.2028
+    Batch [180/183] Loss: 1.8312
+  Epoch [1/10] Train Loss: 1.9230 Acc: 0.3579 | Val Loss: 1.7505 Acc: 0.4308
+  Saved best checkpoint to outputs/checkpoints/plantwild_optuna_resnet50_best.pt
+    Batch [10/183] Loss: 1.5330
+    Batch [20/183] Loss: 1.4016
+    Batch [30/183] Loss: 1.4255
+    Batch [40/183] Loss: 1.3227
+    Batch [50/183] Loss: 1.8595
+    Batch [60/183] Loss: 1.6310
+    Batch [70/183] Loss: 1.3946
+    Batch [80/183] Loss: 1.3538
+    Batch [90/183] Loss: 2.0006
+    Batch [100/183] Loss: 2.1291
+    Batch [110/183] Loss: 1.6817
+    Batch [120/183] Loss: 1.7266
+    Batch [130/183] Loss: 1.2526
+    Batch [140/183] Loss: 1.7670
+    Batch [150/183] Loss: 1.6555
+    Batch [160/183] Loss: 1.4258
+    Batch [170/183] Loss: 1.9125
+    Batch [180/183] Loss: 1.8987
+  Epoch [2/10] Train Loss: 1.5372 Acc: 0.4816 | Val Loss: 1.3789 Acc: 0.5764
+  Saved best checkpoint to outputs/checkpoints/plantwild_optuna_resnet50_best.pt
+    Batch [10/183] Loss: 1.1948
+    Batch [20/183] Loss: 1.3791
+    Batch [30/183] Loss: 1.9557
+    Batch [40/183] Loss: 0.9921
+    Batch [50/183] Loss: 1.3635
+    Batch [60/183] Loss: 1.4390
+    Batch [70/183] Loss: 1.1498
+    Batch [80/183] Loss: 1.2126
+    Batch [90/183] Loss: 1.3986
+    Batch [100/183] Loss: 1.5870
+    Batch [110/183] Loss: 1.5049
+    Batch [120/183] Loss: 1.6888
+    Batch [130/183] Loss: 1.2788
+    Batch [140/183] Loss: 1.1208
+    Batch [150/183] Loss: 1.4464
+    Batch [160/183] Loss: 1.3238
+    Batch [170/183] Loss: 1.7566
+    Batch [180/183] Loss: 1.2475
+  Epoch [3/10] Train Loss: 1.3813 Acc: 0.5396 | Val Loss: 1.1942 Acc: 0.6270
+  Saved best checkpoint to outputs/checkpoints/plantwild_optuna_resnet50_best.pt
+    Batch [10/183] Loss: 1.2112
+    Batch [20/183] Loss: 1.9124
+    Batch [30/183] Loss: 1.7073
+    Batch [40/183] Loss: 1.4748
+    Batch [50/183] Loss: 1.3562
+    Batch [60/183] Loss: 1.3155
+    Batch [70/183] Loss: 1.5783
+    Batch [80/183] Loss: 1.3716
+    Batch [90/183] Loss: 1.0916
+    Batch [100/183] Loss: 1.1929
+    Batch [110/183] Loss: 0.8836
+    Batch [120/183] Loss: 0.8036
+    Batch [130/183] Loss: 1.0160
+    Batch [140/183] Loss: 1.0677
+    Batch [150/183] Loss: 1.2671
+    Batch [160/183] Loss: 1.5518
+    Batch [170/183] Loss: 1.0670
+    Batch [180/183] Loss: 0.9632
+  Epoch [4/10] Train Loss: 1.2834 Acc: 0.5721 | Val Loss: 1.1293 Acc: 0.6450
+  Saved best checkpoint to outputs/checkpoints/plantwild_optuna_resnet50_best.pt
+    Batch [10/183] Loss: 0.9824
+    Batch [20/183] Loss: 1.3876
+    Batch [30/183] Loss: 1.1001
+    Batch [40/183] Loss: 0.9543
+    Batch [50/183] Loss: 0.6381
+    Batch [60/183] Loss: 0.8952
+    Batch [70/183] Loss: 1.0044
+    Batch [80/183] Loss: 0.9703
+    Batch [90/183] Loss: 1.3302
+    Batch [100/183] Loss: 1.0588
+    Batch [110/183] Loss: 1.6415
+    Batch [120/183] Loss: 1.6837
+    Batch [130/183] Loss: 0.9464
+    Batch [140/183] Loss: 1.3663
+    Batch [150/183] Loss: 1.2581
+    Batch [160/183] Loss: 1.3082
+    Batch [170/183] Loss: 1.2222
+    Batch [180/183] Loss: 1.3105
+  Epoch [5/10] Train Loss: 1.2024 Acc: 0.5970 | Val Loss: 1.0135 Acc: 0.6883
+  Saved best checkpoint to outputs/checkpoints/plantwild_optuna_resnet50_best.pt
+    Batch [10/183] Loss: 1.1079
+    Batch [20/183] Loss: 1.2339
+    Batch [30/183] Loss: 1.5614
+    Batch [40/183] Loss: 1.4439
+    Batch [50/183] Loss: 0.9250
+    Batch [60/183] Loss: 1.5672
+    Batch [70/183] Loss: 1.4216
+    Batch [80/183] Loss: 1.8184
+    Batch [90/183] Loss: 0.9232
+    Batch [100/183] Loss: 1.3217
+    Batch [110/183] Loss: 0.9882
+    Batch [120/183] Loss: 1.1356
+    Batch [130/183] Loss: 1.7530
+    Batch [140/183] Loss: 0.9038
+    Batch [150/183] Loss: 0.9503
+    Batch [160/183] Loss: 1.0108
+    Batch [170/183] Loss: 1.1853
+    Batch [180/183] Loss: 1.2630
+  Epoch [6/10] Train Loss: 1.1975 Acc: 0.5939 | Val Loss: 1.0123 Acc: 0.6715
+    Batch [10/183] Loss: 1.2143
+    Batch [20/183] Loss: 0.9775
+    Batch [30/183] Loss: 0.9274
+    Batch [40/183] Loss: 0.9829
+    Batch [50/183] Loss: 1.7343
+    Batch [60/183] Loss: 0.8997
+    Batch [70/183] Loss: 1.0682
+    Batch [80/183] Loss: 1.1648
+    Batch [90/183] Loss: 0.9451
+    Batch [100/183] Loss: 1.4115
+    Batch [110/183] Loss: 0.8016
+    Batch [120/183] Loss: 1.7090
+    Batch [130/183] Loss: 1.0388
+    Batch [140/183] Loss: 1.2285
+    Batch [150/183] Loss: 1.6045
+    Batch [160/183] Loss: 0.8245
+    Batch [170/183] Loss: 1.0281
+    Batch [180/183] Loss: 1.1322
+  Epoch [7/10] Train Loss: 1.1782 Acc: 0.6107 | Val Loss: 0.8745 Acc: 0.6968
+  Saved best checkpoint to outputs/checkpoints/plantwild_optuna_resnet50_best.pt
+    Batch [10/183] Loss: 0.8320
+    Batch [20/183] Loss: 1.1608
+    Batch [30/183] Loss: 1.2370
+    Batch [40/183] Loss: 1.2386
+    Batch [50/183] Loss: 1.0831
+    Batch [60/183] Loss: 0.8010
+    Batch [70/183] Loss: 1.5060
+    Batch [80/183] Loss: 0.8476
+    Batch [90/183] Loss: 0.6684
+    Batch [100/183] Loss: 1.9159
+    Batch [110/183] Loss: 1.2871
+    Batch [120/183] Loss: 1.8245
+    Batch [130/183] Loss: 1.0846
+    Batch [140/183] Loss: 1.3472
+    Batch [150/183] Loss: 0.8605
+    Batch [160/183] Loss: 0.9083
+    Batch [170/183] Loss: 0.6594
+    Batch [180/183] Loss: 1.1618
+  Epoch [8/10] Train Loss: 1.1117 Acc: 0.6250 | Val Loss: 0.8667 Acc: 0.7208
+  Saved best checkpoint to outputs/checkpoints/plantwild_optuna_resnet50_best.pt
+    Batch [10/183] Loss: 1.0561
+    Batch [20/183] Loss: 1.0342
+    Batch [30/183] Loss: 0.5496
+    Batch [40/183] Loss: 0.8101
+    Batch [50/183] Loss: 0.5721
+    Batch [60/183] Loss: 1.8782
+    Batch [70/183] Loss: 0.9901
+    Batch [80/183] Loss: 0.8096
+    Batch [90/183] Loss: 1.3237
+    Batch [100/183] Loss: 1.8944
+    Batch [110/183] Loss: 0.8351
+    Batch [120/183] Loss: 1.1715
+    Batch [130/183] Loss: 1.1400
+    Batch [140/183] Loss: 1.2640
+    Batch [150/183] Loss: 0.8881
+    Batch [160/183] Loss: 1.1620
+    Batch [170/183] Loss: 1.2637
+    Batch [180/183] Loss: 1.1455
+  Epoch [9/10] Train Loss: 1.0405 Acc: 0.6469 | Val Loss: 0.8191 Acc: 0.7196
+    Batch [10/183] Loss: 1.1777
+    Batch [20/183] Loss: 0.8786
+    Batch [30/183] Loss: 0.5043
+    Batch [40/183] Loss: 0.4558
+    Batch [50/183] Loss: 0.6932
+    Batch [60/183] Loss: 0.9410
+    Batch [70/183] Loss: 1.2327
+    Batch [80/183] Loss: 1.0797
+    Batch [90/183] Loss: 0.3816
+    Batch [100/183] Loss: 0.9383
+    Batch [110/183] Loss: 0.5396
+    Batch [120/183] Loss: 1.1114
+    Batch [130/183] Loss: 0.7303
+    Batch [140/183] Loss: 1.0167
+    Batch [150/183] Loss: 0.8133
+    Batch [160/183] Loss: 0.9653
+    Batch [170/183] Loss: 1.3981
+    Batch [180/183] Loss: 1.2138
+  Epoch [10/10] Train Loss: 0.9852 Acc: 0.6612 | Val Loss: 1.1342 Acc: 0.6727
+
+Training complete. Best val accuracy: 0.7208

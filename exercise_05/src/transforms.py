@@ -59,13 +59,18 @@ class RandomHorizontalFlip:
         #
         #   Step 1: Generate a random number (random.random()) and only
         #           proceed if it falls below self.prob.
-        #
+        if random.random() < self.prob:
         #   Step 2: Flip the image using F.hflip().
-        #
+            image = F.hflip(image) #Bild flippen
+
         #   Step 3: Get the image width. Note that the image may be a
         #           PIL image or a tensor at this point depending on
         #           transform ordering — check which type it is and
         #           use .width (PIL) or .shape[-1] (tensor) accordingly.
+            if isinstance(image, Image.Image): # Checks if it is a PIL (True/False) - Breite herausfinden
+                width = image.width
+            else: # or it's Tensor
+                width = image.shape[-1]
         #
         #   Step 4: Mirror the bounding boxes. Clone the boxes first
         #           to avoid modifying the original. Only x-coordinates
@@ -74,8 +79,14 @@ class RandomHorizontalFlip:
         #               new_x2 = width - old_x1
         #           Hint: boxes[:, 0] is all x1 values, boxes[:, 2] is
         #           all x2 values.
+            boxes = target["boxes"].clone() # clones all boxes - Boxen flippen
+
+            boxes[:, 0] = width - target["boxes"][:, 2] # New left x-Coordinate
+            #boxes[:, 0] - all boxes, first column 
+            boxes[:, 2] = width - target["boxes"][:, 0]
         #
         #   Step 5: Update target["boxes"] with the flipped boxes.
+            target["boxes"] = boxes
 
         return image, target
 
@@ -96,24 +107,50 @@ class Resize:
         #   Step 1: Get the original height and width. Same type check
         #           as in RandomHorizontalFlip — PIL uses .size (returns
         #           w, h), tensor uses .shape[-2:] (returns h, w).
-        #
+        if isinstance(image, Image.Image): # Checks if it is a PIL (True/False)
+            old_w, old_h = image.size
+        else: # or it's Tensor
+            old_w, old_h = image.shape[-2:]
+        
         #   Step 2: Compute the scale factor so the shorter side becomes
         #           self.min_size. If self.max_size is set, ensure the
         #           longer side doesn't exceed it.
-        #
+        scale = self.min_size / min(old_h, old_w)
+
+        if self.max_size is not None:
+            if max(old_h, old_w) * scale > self.max_size:
+                scale = self.max_size / max(old_h, old_w)
+        
         #   Step 3: Compute new_h and new_w by multiplying originals
         #           by the scale factor. Resize the image using
         #           F.resize(image, [new_h, new_w]).
-        #
+        new_h = old_h * scale
+        new_w = old_w * scale
+
+        image = F.resize(image, [new_h, new_w])
+
         #   Step 4: Compute separate scale factors for x and y:
         #               scale_x = new_w / old_w
         #               scale_y = new_h / old_h
         #           Multiply all box x-coordinates (columns 0 and 2)
         #           by scale_x, and y-coordinates (columns 1 and 3)
         #           by scale_y.
-        #
+        scale_x = new_w / old_w
+        scale_y = new_h / old_h
+
+        boxes = target["boxes"].clone()
+
+        boxes[:, [0, 2]] *= scale_x # All boxes but only x-Coordinates * scaling - Making the boxes smaller
+        boxes[:, [1, 3]] *= scale_y
+
+        target["boxes"] = boxes
+
         #   Step 5: Recompute target["area"] from the scaled boxes:
         #           area = (x2 - x1) * (y2 - y1).
+        target["area"] = (
+            (boxes[:, 2] - boxes[:, 0])
+            * (boxes[:, 3] - boxes[:, 1])
+        )
 
         return image, target
 
