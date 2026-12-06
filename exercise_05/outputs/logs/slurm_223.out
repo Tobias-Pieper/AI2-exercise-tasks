@@ -1,0 +1,828 @@
+Loaded config from: config.yaml
+Using device: cuda
+Train images: 985 | Val images: 422
+Model: retinanet_resnet50 | Params: 31,967,039
+
+Epoch [1/15] (lr=0.005000)
+    Batch [10/247] Loss: 1.6555 (classification: 1.128, bbox_regression: 0.527)
+    Batch [20/247] Loss: 1.4731 (classification: 1.123, bbox_regression: 0.350)
+    Batch [30/247] Loss: 1.6502 (classification: 1.124, bbox_regression: 0.527)
+    Batch [40/247] Loss: 1.4213 (classification: 1.112, bbox_regression: 0.310)
+    Batch [50/247] Loss: 1.4133 (classification: 1.098, bbox_regression: 0.315)
+    Batch [60/247] Loss: 1.1651 (classification: 0.770, bbox_regression: 0.395)
+    Batch [70/247] Loss: 1.1551 (classification: 0.841, bbox_regression: 0.314)
+    Batch [80/247] Loss: 0.7273 (classification: 0.462, bbox_regression: 0.265)
+    Batch [90/247] Loss: 0.7679 (classification: 0.487, bbox_regression: 0.281)
+    Batch [100/247] Loss: 0.7635 (classification: 0.446, bbox_regression: 0.318)
+    Batch [110/247] Loss: 0.6364 (classification: 0.383, bbox_regression: 0.253)
+    Batch [120/247] Loss: 0.4819 (classification: 0.308, bbox_regression: 0.174)
+    Batch [130/247] Loss: 0.6006 (classification: 0.369, bbox_regression: 0.231)
+    Batch [140/247] Loss: 0.7653 (classification: 0.480, bbox_regression: 0.285)
+    Batch [150/247] Loss: 0.5950 (classification: 0.406, bbox_regression: 0.189)
+    Batch [160/247] Loss: 0.6135 (classification: 0.337, bbox_regression: 0.277)
+    Batch [170/247] Loss: 0.6874 (classification: 0.385, bbox_regression: 0.302)
+    Batch [180/247] Loss: 0.6615 (classification: 0.391, bbox_regression: 0.271)
+    Batch [190/247] Loss: 0.5408 (classification: 0.322, bbox_regression: 0.219)
+    Batch [200/247] Loss: 0.4865 (classification: 0.305, bbox_regression: 0.182)
+    Batch [210/247] Loss: 0.6333 (classification: 0.352, bbox_regression: 0.282)
+    Batch [220/247] Loss: 0.5771 (classification: 0.361, bbox_regression: 0.216)
+    Batch [230/247] Loss: 0.6659 (classification: 0.378, bbox_regression: 0.288)
+    Batch [240/247] Loss: 0.5982 (classification: 0.339, bbox_regression: 0.259)
+  Train Loss: 0.8789
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.19s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.92s).
+Accumulating evaluation results...
+DONE (t=0.33s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.244
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.387
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.257
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.179
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.349
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.265
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.053
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.357
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.497
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.441
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.653
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.612
+  Val mAP@[.50:.95]: 0.2440
+  Val AP@.50:        0.3870
+  ✓ Saved best checkpoint (mAP=0.2440)
+
+Epoch [2/15] (lr=0.004945)
+    Batch [10/247] Loss: 0.4420 (classification: 0.265, bbox_regression: 0.177)
+    Batch [20/247] Loss: 0.5274 (classification: 0.313, bbox_regression: 0.215)
+    Batch [30/247] Loss: 0.4584 (classification: 0.288, bbox_regression: 0.170)
+    Batch [40/247] Loss: 0.4476 (classification: 0.270, bbox_regression: 0.177)
+    Batch [50/247] Loss: 0.3659 (classification: 0.228, bbox_regression: 0.138)
+    Batch [60/247] Loss: 0.4765 (classification: 0.285, bbox_regression: 0.192)
+    Batch [70/247] Loss: 0.3930 (classification: 0.235, bbox_regression: 0.158)
+    Batch [80/247] Loss: 0.3698 (classification: 0.213, bbox_regression: 0.157)
+    Batch [90/247] Loss: 0.4212 (classification: 0.241, bbox_regression: 0.180)
+    Batch [100/247] Loss: 0.5146 (classification: 0.277, bbox_regression: 0.238)
+    Batch [110/247] Loss: 0.4854 (classification: 0.243, bbox_regression: 0.242)
+    Batch [120/247] Loss: 0.6135 (classification: 0.303, bbox_regression: 0.310)
+    Batch [130/247] Loss: 0.3883 (classification: 0.221, bbox_regression: 0.167)
+    Batch [140/247] Loss: 0.3743 (classification: 0.210, bbox_regression: 0.164)
+    Batch [150/247] Loss: 0.3829 (classification: 0.205, bbox_regression: 0.178)
+    Batch [160/247] Loss: 0.3860 (classification: 0.196, bbox_regression: 0.190)
+    Batch [170/247] Loss: 0.4820 (classification: 0.244, bbox_regression: 0.238)
+    Batch [180/247] Loss: 0.4804 (classification: 0.242, bbox_regression: 0.238)
+    Batch [190/247] Loss: 0.4438 (classification: 0.268, bbox_regression: 0.176)
+    Batch [200/247] Loss: 0.3961 (classification: 0.201, bbox_regression: 0.196)
+    Batch [210/247] Loss: 0.4184 (classification: 0.219, bbox_regression: 0.200)
+    Batch [220/247] Loss: 0.4308 (classification: 0.229, bbox_regression: 0.202)
+    Batch [230/247] Loss: 0.4239 (classification: 0.212, bbox_regression: 0.212)
+    Batch [240/247] Loss: 0.3618 (classification: 0.193, bbox_regression: 0.169)
+  Train Loss: 0.4507
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.21s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.45s).
+Accumulating evaluation results...
+DONE (t=0.29s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.373
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.545
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.395
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.294
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.544
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.377
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.086
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.464
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.567
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.509
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.714
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.605
+  Val mAP@[.50:.95]: 0.3733
+  Val AP@.50:        0.5450
+  ✓ Saved best checkpoint (mAP=0.3733)
+
+Epoch [3/15] (lr=0.004784)
+    Batch [10/247] Loss: 0.3733 (classification: 0.197, bbox_regression: 0.176)
+    Batch [20/247] Loss: 0.3717 (classification: 0.205, bbox_regression: 0.167)
+    Batch [30/247] Loss: 0.3164 (classification: 0.172, bbox_regression: 0.144)
+    Batch [40/247] Loss: 0.3517 (classification: 0.169, bbox_regression: 0.183)
+    Batch [50/247] Loss: 0.4397 (classification: 0.241, bbox_regression: 0.199)
+    Batch [60/247] Loss: 0.3422 (classification: 0.164, bbox_regression: 0.178)
+    Batch [70/247] Loss: 0.4253 (classification: 0.193, bbox_regression: 0.233)
+    Batch [80/247] Loss: 0.3603 (classification: 0.193, bbox_regression: 0.167)
+    Batch [90/247] Loss: 0.4775 (classification: 0.270, bbox_regression: 0.207)
+    Batch [100/247] Loss: 0.4437 (classification: 0.263, bbox_regression: 0.181)
+    Batch [110/247] Loss: 0.3344 (classification: 0.184, bbox_regression: 0.150)
+    Batch [120/247] Loss: 0.2955 (classification: 0.156, bbox_regression: 0.139)
+    Batch [130/247] Loss: 0.4108 (classification: 0.192, bbox_regression: 0.218)
+    Batch [140/247] Loss: 0.3812 (classification: 0.188, bbox_regression: 0.193)
+    Batch [150/247] Loss: 0.3441 (classification: 0.171, bbox_regression: 0.173)
+    Batch [160/247] Loss: 0.4048 (classification: 0.198, bbox_regression: 0.207)
+    Batch [170/247] Loss: 0.2754 (classification: 0.133, bbox_regression: 0.142)
+    Batch [180/247] Loss: 0.3489 (classification: 0.167, bbox_regression: 0.182)
+    Batch [190/247] Loss: 0.2214 (classification: 0.121, bbox_regression: 0.100)
+    Batch [200/247] Loss: 0.3754 (classification: 0.212, bbox_regression: 0.163)
+    Batch [210/247] Loss: 0.2608 (classification: 0.151, bbox_regression: 0.109)
+    Batch [220/247] Loss: 0.3586 (classification: 0.161, bbox_regression: 0.198)
+    Batch [230/247] Loss: 0.4099 (classification: 0.208, bbox_regression: 0.202)
+    Batch [240/247] Loss: 0.4254 (classification: 0.225, bbox_regression: 0.200)
+  Train Loss: 0.3695
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.22s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.91s).
+Accumulating evaluation results...
+DONE (t=0.34s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.458
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.680
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.472
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.376
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.595
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.405
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.096
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.519
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.606
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.555
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.729
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.572
+  Val mAP@[.50:.95]: 0.4582
+  Val AP@.50:        0.6801
+  ✓ Saved best checkpoint (mAP=0.4582)
+
+Epoch [4/15] (lr=0.004523)
+    Batch [10/247] Loss: 0.4760 (classification: 0.229, bbox_regression: 0.247)
+    Batch [20/247] Loss: 0.2897 (classification: 0.127, bbox_regression: 0.163)
+    Batch [30/247] Loss: 0.4614 (classification: 0.204, bbox_regression: 0.258)
+    Batch [40/247] Loss: 0.3245 (classification: 0.163, bbox_regression: 0.161)
+    Batch [50/247] Loss: 0.4597 (classification: 0.224, bbox_regression: 0.235)
+    Batch [60/247] Loss: 0.4016 (classification: 0.195, bbox_regression: 0.207)
+    Batch [70/247] Loss: 0.2588 (classification: 0.106, bbox_regression: 0.153)
+    Batch [80/247] Loss: 0.3134 (classification: 0.143, bbox_regression: 0.170)
+    Batch [90/247] Loss: 0.2821 (classification: 0.132, bbox_regression: 0.150)
+    Batch [100/247] Loss: 0.2447 (classification: 0.126, bbox_regression: 0.119)
+    Batch [110/247] Loss: 0.4617 (classification: 0.197, bbox_regression: 0.265)
+    Batch [120/247] Loss: 0.4795 (classification: 0.217, bbox_regression: 0.262)
+    Batch [130/247] Loss: 0.2563 (classification: 0.121, bbox_regression: 0.135)
+    Batch [140/247] Loss: 0.2192 (classification: 0.101, bbox_regression: 0.118)
+    Batch [150/247] Loss: 0.3008 (classification: 0.161, bbox_regression: 0.140)
+    Batch [160/247] Loss: 0.4259 (classification: 0.186, bbox_regression: 0.240)
+    Batch [170/247] Loss: 0.3170 (classification: 0.149, bbox_regression: 0.168)
+    Batch [180/247] Loss: 0.3658 (classification: 0.177, bbox_regression: 0.189)
+    Batch [190/247] Loss: 0.2781 (classification: 0.146, bbox_regression: 0.132)
+    Batch [200/247] Loss: 0.3291 (classification: 0.154, bbox_regression: 0.175)
+    Batch [210/247] Loss: 0.2312 (classification: 0.114, bbox_regression: 0.117)
+    Batch [220/247] Loss: 0.1909 (classification: 0.088, bbox_regression: 0.103)
+    Batch [230/247] Loss: 0.3837 (classification: 0.192, bbox_regression: 0.192)
+    Batch [240/247] Loss: 0.4975 (classification: 0.211, bbox_regression: 0.286)
+  Train Loss: 0.3237
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.20s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.51s).
+Accumulating evaluation results...
+DONE (t=0.30s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.496
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.726
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.526
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.427
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.661
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.402
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.104
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.542
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.618
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.569
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.779
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.617
+  Val mAP@[.50:.95]: 0.4961
+  Val AP@.50:        0.7264
+  ✓ Saved best checkpoint (mAP=0.4961)
+
+Epoch [5/15] (lr=0.004173)
+    Batch [10/247] Loss: 0.2881 (classification: 0.128, bbox_regression: 0.160)
+    Batch [20/247] Loss: 0.1858 (classification: 0.093, bbox_regression: 0.093)
+    Batch [30/247] Loss: 0.3517 (classification: 0.170, bbox_regression: 0.182)
+    Batch [40/247] Loss: 0.4194 (classification: 0.211, bbox_regression: 0.208)
+    Batch [50/247] Loss: 0.2449 (classification: 0.123, bbox_regression: 0.122)
+    Batch [60/247] Loss: 0.2934 (classification: 0.142, bbox_regression: 0.152)
+    Batch [70/247] Loss: 0.2806 (classification: 0.122, bbox_regression: 0.158)
+    Batch [80/247] Loss: 0.2479 (classification: 0.111, bbox_regression: 0.137)
+    Batch [90/247] Loss: 0.2273 (classification: 0.109, bbox_regression: 0.118)
+    Batch [100/247] Loss: 0.3135 (classification: 0.145, bbox_regression: 0.169)
+    Batch [110/247] Loss: 0.2760 (classification: 0.132, bbox_regression: 0.144)
+    Batch [120/247] Loss: 0.2742 (classification: 0.115, bbox_regression: 0.159)
+    Batch [130/247] Loss: 0.2469 (classification: 0.113, bbox_regression: 0.134)
+    Batch [140/247] Loss: 0.2385 (classification: 0.106, bbox_regression: 0.133)
+    Batch [150/247] Loss: 0.3092 (classification: 0.131, bbox_regression: 0.178)
+    Batch [160/247] Loss: 0.2806 (classification: 0.127, bbox_regression: 0.154)
+    Batch [170/247] Loss: 0.3416 (classification: 0.164, bbox_regression: 0.178)
+    Batch [180/247] Loss: 0.3740 (classification: 0.183, bbox_regression: 0.191)
+    Batch [190/247] Loss: 0.3195 (classification: 0.157, bbox_regression: 0.163)
+    Batch [200/247] Loss: 0.2041 (classification: 0.082, bbox_regression: 0.122)
+    Batch [210/247] Loss: 0.2954 (classification: 0.126, bbox_regression: 0.169)
+    Batch [220/247] Loss: 0.4042 (classification: 0.176, bbox_regression: 0.228)
+    Batch [230/247] Loss: 0.2368 (classification: 0.101, bbox_regression: 0.136)
+    Batch [240/247] Loss: 0.2098 (classification: 0.097, bbox_regression: 0.113)
+  Train Loss: 0.2914
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.21s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.28s).
+Accumulating evaluation results...
+DONE (t=0.28s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.512
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.748
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.532
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.438
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.660
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.416
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.107
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.556
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.631
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.581
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.796
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.581
+  Val mAP@[.50:.95]: 0.5124
+  Val AP@.50:        0.7480
+  ✓ Saved best checkpoint (mAP=0.5124)
+
+Epoch [6/15] (lr=0.003750)
+    Batch [10/247] Loss: 0.2920 (classification: 0.109, bbox_regression: 0.183)
+    Batch [20/247] Loss: 0.3060 (classification: 0.123, bbox_regression: 0.183)
+    Batch [30/247] Loss: 0.2386 (classification: 0.103, bbox_regression: 0.136)
+    Batch [40/247] Loss: 0.2873 (classification: 0.143, bbox_regression: 0.144)
+    Batch [50/247] Loss: 0.3117 (classification: 0.142, bbox_regression: 0.170)
+    Batch [60/247] Loss: 0.3022 (classification: 0.129, bbox_regression: 0.174)
+    Batch [70/247] Loss: 0.3033 (classification: 0.138, bbox_regression: 0.165)
+    Batch [80/247] Loss: 0.3955 (classification: 0.184, bbox_regression: 0.212)
+    Batch [90/247] Loss: 0.2253 (classification: 0.102, bbox_regression: 0.124)
+    Batch [100/247] Loss: 0.2693 (classification: 0.133, bbox_regression: 0.136)
+    Batch [110/247] Loss: 0.1799 (classification: 0.078, bbox_regression: 0.102)
+    Batch [120/247] Loss: 0.2545 (classification: 0.111, bbox_regression: 0.144)
+    Batch [130/247] Loss: 0.3220 (classification: 0.155, bbox_regression: 0.167)
+    Batch [140/247] Loss: 0.2065 (classification: 0.099, bbox_regression: 0.107)
+    Batch [150/247] Loss: 0.2920 (classification: 0.149, bbox_regression: 0.143)
+    Batch [160/247] Loss: 0.2893 (classification: 0.136, bbox_regression: 0.153)
+    Batch [170/247] Loss: 0.2511 (classification: 0.109, bbox_regression: 0.142)
+    Batch [180/247] Loss: 0.2055 (classification: 0.092, bbox_regression: 0.113)
+    Batch [190/247] Loss: 0.2566 (classification: 0.100, bbox_regression: 0.156)
+    Batch [200/247] Loss: 0.1666 (classification: 0.072, bbox_regression: 0.094)
+    Batch [210/247] Loss: 0.2323 (classification: 0.091, bbox_regression: 0.141)
+    Batch [220/247] Loss: 0.2837 (classification: 0.128, bbox_regression: 0.156)
+    Batch [230/247] Loss: 0.2971 (classification: 0.124, bbox_regression: 0.173)
+    Batch [240/247] Loss: 0.3042 (classification: 0.151, bbox_regression: 0.153)
+  Train Loss: 0.2625
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.21s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.83s).
+Accumulating evaluation results...
+DONE (t=0.32s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.506
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.739
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.515
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.423
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.686
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.423
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.107
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.552
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.630
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.579
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.792
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.640
+  Val mAP@[.50:.95]: 0.5059
+  Val AP@.50:        0.7388
+
+Epoch [7/15] (lr=0.003273)
+    Batch [10/247] Loss: 0.2877 (classification: 0.132, bbox_regression: 0.156)
+    Batch [20/247] Loss: 0.2595 (classification: 0.118, bbox_regression: 0.141)
+    Batch [30/247] Loss: 0.2908 (classification: 0.135, bbox_regression: 0.156)
+    Batch [40/247] Loss: 0.1761 (classification: 0.075, bbox_regression: 0.101)
+    Batch [50/247] Loss: 0.1818 (classification: 0.073, bbox_regression: 0.109)
+    Batch [60/247] Loss: 0.2111 (classification: 0.098, bbox_regression: 0.113)
+    Batch [70/247] Loss: 0.2198 (classification: 0.097, bbox_regression: 0.123)
+    Batch [80/247] Loss: 0.2754 (classification: 0.112, bbox_regression: 0.164)
+    Batch [90/247] Loss: 0.2398 (classification: 0.131, bbox_regression: 0.109)
+    Batch [100/247] Loss: 0.1516 (classification: 0.056, bbox_regression: 0.095)
+    Batch [110/247] Loss: 0.2502 (classification: 0.105, bbox_regression: 0.145)
+    Batch [120/247] Loss: 0.2711 (classification: 0.124, bbox_regression: 0.147)
+    Batch [130/247] Loss: 0.2599 (classification: 0.104, bbox_regression: 0.156)
+    Batch [140/247] Loss: 0.3219 (classification: 0.137, bbox_regression: 0.185)
+    Batch [150/247] Loss: 0.2357 (classification: 0.097, bbox_regression: 0.139)
+    Batch [160/247] Loss: 0.2581 (classification: 0.113, bbox_regression: 0.145)
+    Batch [170/247] Loss: 0.1308 (classification: 0.053, bbox_regression: 0.078)
+    Batch [180/247] Loss: 0.2412 (classification: 0.098, bbox_regression: 0.144)
+    Batch [190/247] Loss: 0.2215 (classification: 0.093, bbox_regression: 0.129)
+    Batch [200/247] Loss: 0.1799 (classification: 0.073, bbox_regression: 0.107)
+    Batch [210/247] Loss: 0.1991 (classification: 0.086, bbox_regression: 0.113)
+    Batch [220/247] Loss: 0.1991 (classification: 0.092, bbox_regression: 0.107)
+    Batch [230/247] Loss: 0.2338 (classification: 0.095, bbox_regression: 0.139)
+    Batch [240/247] Loss: 0.2235 (classification: 0.078, bbox_regression: 0.145)
+  Train Loss: 0.2388
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.18s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.25s).
+Accumulating evaluation results...
+DONE (t=0.27s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.545
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.768
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.571
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.479
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.716
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.429
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.112
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.590
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.656
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.605
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.823
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.443
+  Val mAP@[.50:.95]: 0.5447
+  Val AP@.50:        0.7685
+  ✓ Saved best checkpoint (mAP=0.5447)
+
+Epoch [8/15] (lr=0.002761)
+    Batch [10/247] Loss: 0.2411 (classification: 0.117, bbox_regression: 0.124)
+    Batch [20/247] Loss: 0.1701 (classification: 0.068, bbox_regression: 0.102)
+    Batch [30/247] Loss: 0.1484 (classification: 0.058, bbox_regression: 0.090)
+    Batch [40/247] Loss: 0.1872 (classification: 0.074, bbox_regression: 0.114)
+    Batch [50/247] Loss: 0.1829 (classification: 0.076, bbox_regression: 0.107)
+    Batch [60/247] Loss: 0.3114 (classification: 0.137, bbox_regression: 0.175)
+    Batch [70/247] Loss: 0.1915 (classification: 0.089, bbox_regression: 0.102)
+    Batch [80/247] Loss: 0.2337 (classification: 0.106, bbox_regression: 0.127)
+    Batch [90/247] Loss: 0.1713 (classification: 0.077, bbox_regression: 0.094)
+    Batch [100/247] Loss: 0.1943 (classification: 0.085, bbox_regression: 0.109)
+    Batch [110/247] Loss: 0.1868 (classification: 0.079, bbox_regression: 0.108)
+    Batch [120/247] Loss: 0.2070 (classification: 0.082, bbox_regression: 0.125)
+    Batch [130/247] Loss: 0.3323 (classification: 0.167, bbox_regression: 0.165)
+    Batch [140/247] Loss: 0.2144 (classification: 0.086, bbox_regression: 0.128)
+    Batch [150/247] Loss: 0.2568 (classification: 0.107, bbox_regression: 0.150)
+    Batch [160/247] Loss: 0.3647 (classification: 0.129, bbox_regression: 0.236)
+    Batch [170/247] Loss: 0.2059 (classification: 0.090, bbox_regression: 0.116)
+    Batch [180/247] Loss: 0.2098 (classification: 0.089, bbox_regression: 0.121)
+    Batch [190/247] Loss: 0.2466 (classification: 0.116, bbox_regression: 0.131)
+    Batch [200/247] Loss: 0.2190 (classification: 0.078, bbox_regression: 0.141)
+    Batch [210/247] Loss: 0.2395 (classification: 0.098, bbox_regression: 0.141)
+    Batch [220/247] Loss: 0.2863 (classification: 0.123, bbox_regression: 0.163)
+    Batch [230/247] Loss: 0.2387 (classification: 0.100, bbox_regression: 0.139)
+    Batch [240/247] Loss: 0.2614 (classification: 0.108, bbox_regression: 0.153)
+  Train Loss: 0.2182
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.19s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.10s).
+Accumulating evaluation results...
+DONE (t=0.30s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.550
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.777
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.577
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.486
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.694
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.435
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.116
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.591
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.655
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.604
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.816
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.546
+  Val mAP@[.50:.95]: 0.5502
+  Val AP@.50:        0.7770
+  ✓ Saved best checkpoint (mAP=0.5502)
+
+Epoch [9/15] (lr=0.002239)
+    Batch [10/247] Loss: 0.2679 (classification: 0.120, bbox_regression: 0.148)
+    Batch [20/247] Loss: 0.1802 (classification: 0.069, bbox_regression: 0.112)
+    Batch [30/247] Loss: 0.2070 (classification: 0.093, bbox_regression: 0.114)
+    Batch [40/247] Loss: 0.1766 (classification: 0.066, bbox_regression: 0.111)
+    Batch [50/247] Loss: 0.1607 (classification: 0.057, bbox_regression: 0.104)
+    Batch [60/247] Loss: 0.2151 (classification: 0.094, bbox_regression: 0.121)
+    Batch [70/247] Loss: 0.1411 (classification: 0.052, bbox_regression: 0.089)
+    Batch [80/247] Loss: 0.1645 (classification: 0.069, bbox_regression: 0.095)
+    Batch [90/247] Loss: 0.1507 (classification: 0.044, bbox_regression: 0.106)
+    Batch [100/247] Loss: 0.1427 (classification: 0.063, bbox_regression: 0.080)
+    Batch [110/247] Loss: 0.1813 (classification: 0.076, bbox_regression: 0.105)
+    Batch [120/247] Loss: 0.1720 (classification: 0.070, bbox_regression: 0.102)
+    Batch [130/247] Loss: 0.2141 (classification: 0.100, bbox_regression: 0.114)
+    Batch [140/247] Loss: 0.1652 (classification: 0.070, bbox_regression: 0.095)
+    Batch [150/247] Loss: 0.3187 (classification: 0.135, bbox_regression: 0.183)
+    Batch [160/247] Loss: 0.1910 (classification: 0.088, bbox_regression: 0.103)
+    Batch [170/247] Loss: 0.1917 (classification: 0.078, bbox_regression: 0.114)
+    Batch [180/247] Loss: 0.1791 (classification: 0.067, bbox_regression: 0.112)
+    Batch [190/247] Loss: 0.2235 (classification: 0.108, bbox_regression: 0.116)
+    Batch [200/247] Loss: 0.1792 (classification: 0.078, bbox_regression: 0.101)
+    Batch [210/247] Loss: 0.1995 (classification: 0.085, bbox_regression: 0.114)
+    Batch [220/247] Loss: 0.1790 (classification: 0.071, bbox_regression: 0.108)
+    Batch [230/247] Loss: 0.2434 (classification: 0.104, bbox_regression: 0.139)
+    Batch [240/247] Loss: 0.2027 (classification: 0.083, bbox_regression: 0.120)
+  Train Loss: 0.2019
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.18s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.14s).
+Accumulating evaluation results...
+DONE (t=0.26s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.570
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.806
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.592
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.502
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.733
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.437
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.118
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.605
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.664
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.613
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.834
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.450
+  Val mAP@[.50:.95]: 0.5696
+  Val AP@.50:        0.8065
+  ✓ Saved best checkpoint (mAP=0.5696)
+
+Epoch [10/15] (lr=0.001727)
+    Batch [10/247] Loss: 0.1574 (classification: 0.061, bbox_regression: 0.097)
+    Batch [20/247] Loss: 0.1969 (classification: 0.082, bbox_regression: 0.115)
+    Batch [30/247] Loss: 0.1800 (classification: 0.080, bbox_regression: 0.100)
+    Batch [40/247] Loss: 0.2831 (classification: 0.125, bbox_regression: 0.158)
+    Batch [50/247] Loss: 0.1650 (classification: 0.060, bbox_regression: 0.105)
+    Batch [60/247] Loss: 0.1336 (classification: 0.057, bbox_regression: 0.076)
+    Batch [70/247] Loss: 0.2998 (classification: 0.157, bbox_regression: 0.142)
+    Batch [80/247] Loss: 0.1727 (classification: 0.066, bbox_regression: 0.107)
+    Batch [90/247] Loss: 0.2330 (classification: 0.100, bbox_regression: 0.133)
+    Batch [100/247] Loss: 0.2283 (classification: 0.093, bbox_regression: 0.136)
+    Batch [110/247] Loss: 0.1785 (classification: 0.079, bbox_regression: 0.100)
+    Batch [120/247] Loss: 0.2162 (classification: 0.097, bbox_regression: 0.119)
+    Batch [130/247] Loss: 0.1755 (classification: 0.075, bbox_regression: 0.100)
+    Batch [140/247] Loss: 0.1913 (classification: 0.067, bbox_regression: 0.124)
+    Batch [150/247] Loss: 0.1441 (classification: 0.047, bbox_regression: 0.097)
+    Batch [160/247] Loss: 0.2008 (classification: 0.089, bbox_regression: 0.112)
+    Batch [170/247] Loss: 0.1333 (classification: 0.046, bbox_regression: 0.087)
+    Batch [180/247] Loss: 0.1479 (classification: 0.061, bbox_regression: 0.087)
+    Batch [190/247] Loss: 0.1283 (classification: 0.044, bbox_regression: 0.084)
+    Batch [200/247] Loss: 0.2705 (classification: 0.121, bbox_regression: 0.150)
+    Batch [210/247] Loss: 0.2848 (classification: 0.108, bbox_regression: 0.176)
+    Batch [220/247] Loss: 0.1746 (classification: 0.067, bbox_regression: 0.108)
+    Batch [230/247] Loss: 0.2216 (classification: 0.078, bbox_regression: 0.143)
+    Batch [240/247] Loss: 0.1725 (classification: 0.074, bbox_regression: 0.098)
+  Train Loss: 0.1874
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.20s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.10s).
+Accumulating evaluation results...
+DONE (t=0.26s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.573
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.805
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.599
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.509
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.730
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.450
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.119
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.609
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.669
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.618
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.838
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.499
+  Val mAP@[.50:.95]: 0.5729
+  Val AP@.50:        0.8046
+  ✓ Saved best checkpoint (mAP=0.5729)
+
+Epoch [11/15] (lr=0.001250)
+    Batch [10/247] Loss: 0.1546 (classification: 0.053, bbox_regression: 0.101)
+    Batch [20/247] Loss: 0.2081 (classification: 0.083, bbox_regression: 0.125)
+    Batch [30/247] Loss: 0.1735 (classification: 0.075, bbox_regression: 0.098)
+    Batch [40/247] Loss: 0.1100 (classification: 0.032, bbox_regression: 0.078)
+    Batch [50/247] Loss: 0.1861 (classification: 0.079, bbox_regression: 0.107)
+    Batch [60/247] Loss: 0.1253 (classification: 0.044, bbox_regression: 0.081)
+    Batch [70/247] Loss: 0.1837 (classification: 0.082, bbox_regression: 0.101)
+    Batch [80/247] Loss: 0.2072 (classification: 0.099, bbox_regression: 0.109)
+    Batch [90/247] Loss: 0.1606 (classification: 0.066, bbox_regression: 0.095)
+    Batch [100/247] Loss: 0.1672 (classification: 0.072, bbox_regression: 0.095)
+    Batch [110/247] Loss: 0.1698 (classification: 0.074, bbox_regression: 0.096)
+    Batch [120/247] Loss: 0.2123 (classification: 0.097, bbox_regression: 0.115)
+    Batch [130/247] Loss: 0.1825 (classification: 0.072, bbox_regression: 0.110)
+    Batch [140/247] Loss: 0.2044 (classification: 0.078, bbox_regression: 0.127)
+    Batch [150/247] Loss: 0.2371 (classification: 0.093, bbox_regression: 0.144)
+    Batch [160/247] Loss: 0.1044 (classification: 0.035, bbox_regression: 0.069)
+    Batch [170/247] Loss: 0.2254 (classification: 0.111, bbox_regression: 0.115)
+    Batch [180/247] Loss: 0.1513 (classification: 0.064, bbox_regression: 0.087)
+    Batch [190/247] Loss: 0.1945 (classification: 0.089, bbox_regression: 0.106)
+    Batch [200/247] Loss: 0.1787 (classification: 0.073, bbox_regression: 0.106)
+    Batch [210/247] Loss: 0.1187 (classification: 0.044, bbox_regression: 0.075)
+    Batch [220/247] Loss: 0.1767 (classification: 0.075, bbox_regression: 0.102)
+    Batch [230/247] Loss: 0.1841 (classification: 0.070, bbox_regression: 0.114)
+    Batch [240/247] Loss: 0.2717 (classification: 0.138, bbox_regression: 0.134)
+  Train Loss: 0.1785
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.19s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.16s).
+Accumulating evaluation results...
+DONE (t=0.27s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.583
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.821
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.608
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.515
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.747
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.439
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.120
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.614
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.672
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.622
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.838
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.451
+  Val mAP@[.50:.95]: 0.5825
+  Val AP@.50:        0.8210
+  ✓ Saved best checkpoint (mAP=0.5825)
+
+Epoch [12/15] (lr=0.000827)
+    Batch [10/247] Loss: 0.2000 (classification: 0.102, bbox_regression: 0.098)
+    Batch [20/247] Loss: 0.1494 (classification: 0.053, bbox_regression: 0.096)
+    Batch [30/247] Loss: 0.1894 (classification: 0.079, bbox_regression: 0.110)
+    Batch [40/247] Loss: 0.2042 (classification: 0.097, bbox_regression: 0.107)
+    Batch [50/247] Loss: 0.1752 (classification: 0.066, bbox_regression: 0.109)
+    Batch [60/247] Loss: 0.1683 (classification: 0.070, bbox_regression: 0.098)
+    Batch [70/247] Loss: 0.1568 (classification: 0.064, bbox_regression: 0.092)
+    Batch [80/247] Loss: 0.1329 (classification: 0.048, bbox_regression: 0.085)
+    Batch [90/247] Loss: 0.1412 (classification: 0.057, bbox_regression: 0.084)
+    Batch [100/247] Loss: 0.2155 (classification: 0.084, bbox_regression: 0.131)
+    Batch [110/247] Loss: 0.1596 (classification: 0.054, bbox_regression: 0.106)
+    Batch [120/247] Loss: 0.1923 (classification: 0.075, bbox_regression: 0.117)
+    Batch [130/247] Loss: 0.1604 (classification: 0.062, bbox_regression: 0.099)
+    Batch [140/247] Loss: 0.1244 (classification: 0.047, bbox_regression: 0.077)
+    Batch [150/247] Loss: 0.0933 (classification: 0.040, bbox_regression: 0.053)
+    Batch [160/247] Loss: 0.1247 (classification: 0.047, bbox_regression: 0.078)
+    Batch [170/247] Loss: 0.2035 (classification: 0.091, bbox_regression: 0.112)
+    Batch [180/247] Loss: 0.1393 (classification: 0.053, bbox_regression: 0.086)
+    Batch [190/247] Loss: 0.1629 (classification: 0.080, bbox_regression: 0.083)
+    Batch [200/247] Loss: 0.1992 (classification: 0.081, bbox_regression: 0.118)
+    Batch [210/247] Loss: 0.1548 (classification: 0.062, bbox_regression: 0.093)
+    Batch [220/247] Loss: 0.1677 (classification: 0.073, bbox_regression: 0.095)
+    Batch [230/247] Loss: 0.1781 (classification: 0.081, bbox_regression: 0.097)
+    Batch [240/247] Loss: 0.1825 (classification: 0.074, bbox_regression: 0.108)
+  Train Loss: 0.1697
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.20s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.14s).
+Accumulating evaluation results...
+DONE (t=0.28s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.583
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.814
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.611
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.519
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.740
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.439
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.121
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.614
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.675
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.625
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.844
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.452
+  Val mAP@[.50:.95]: 0.5825
+  Val AP@.50:        0.8139
+
+Epoch [13/15] (lr=0.000477)
+    Batch [10/247] Loss: 0.1404 (classification: 0.056, bbox_regression: 0.085)
+    Batch [20/247] Loss: 0.1773 (classification: 0.077, bbox_regression: 0.100)
+    Batch [30/247] Loss: 0.2152 (classification: 0.081, bbox_regression: 0.134)
+    Batch [40/247] Loss: 0.1678 (classification: 0.070, bbox_regression: 0.098)
+    Batch [50/247] Loss: 0.2381 (classification: 0.084, bbox_regression: 0.154)
+    Batch [60/247] Loss: 0.1919 (classification: 0.089, bbox_regression: 0.103)
+    Batch [70/247] Loss: 0.1411 (classification: 0.049, bbox_regression: 0.092)
+    Batch [80/247] Loss: 0.1645 (classification: 0.057, bbox_regression: 0.108)
+    Batch [90/247] Loss: 0.1536 (classification: 0.062, bbox_regression: 0.092)
+    Batch [100/247] Loss: 0.1653 (classification: 0.063, bbox_regression: 0.102)
+    Batch [110/247] Loss: 0.2300 (classification: 0.089, bbox_regression: 0.141)
+    Batch [120/247] Loss: 0.1673 (classification: 0.066, bbox_regression: 0.101)
+    Batch [130/247] Loss: 0.2059 (classification: 0.087, bbox_regression: 0.118)
+    Batch [140/247] Loss: 0.1799 (classification: 0.069, bbox_regression: 0.110)
+    Batch [150/247] Loss: 0.2142 (classification: 0.096, bbox_regression: 0.119)
+    Batch [160/247] Loss: 0.1416 (classification: 0.057, bbox_regression: 0.085)
+    Batch [170/247] Loss: 0.1505 (classification: 0.066, bbox_regression: 0.084)
+    Batch [180/247] Loss: 0.1613 (classification: 0.060, bbox_regression: 0.101)
+    Batch [190/247] Loss: 0.1321 (classification: 0.045, bbox_regression: 0.087)
+    Batch [200/247] Loss: 0.1495 (classification: 0.063, bbox_regression: 0.087)
+    Batch [210/247] Loss: 0.1842 (classification: 0.075, bbox_regression: 0.109)
+    Batch [220/247] Loss: 0.1738 (classification: 0.066, bbox_regression: 0.108)
+    Batch [230/247] Loss: 0.1692 (classification: 0.074, bbox_regression: 0.095)
+    Batch [240/247] Loss: 0.2125 (classification: 0.093, bbox_regression: 0.120)
+  Train Loss: 0.1631
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.18s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=2.79s).
+Accumulating evaluation results...
+DONE (t=0.24s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.590
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.824
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.619
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.526
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.744
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.442
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.122
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.621
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.678
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.629
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.842
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.454
+  Val mAP@[.50:.95]: 0.5903
+  Val AP@.50:        0.8240
+  ✓ Saved best checkpoint (mAP=0.5903)
+
+Epoch [14/15] (lr=0.000216)
+    Batch [10/247] Loss: 0.1718 (classification: 0.068, bbox_regression: 0.104)
+    Batch [20/247] Loss: 0.1265 (classification: 0.039, bbox_regression: 0.087)
+    Batch [30/247] Loss: 0.1384 (classification: 0.049, bbox_regression: 0.089)
+    Batch [40/247] Loss: 0.1447 (classification: 0.064, bbox_regression: 0.081)
+    Batch [50/247] Loss: 0.1699 (classification: 0.065, bbox_regression: 0.104)
+    Batch [60/247] Loss: 0.1547 (classification: 0.046, bbox_regression: 0.108)
+    Batch [70/247] Loss: 0.1870 (classification: 0.077, bbox_regression: 0.110)
+    Batch [80/247] Loss: 0.1687 (classification: 0.065, bbox_regression: 0.104)
+    Batch [90/247] Loss: 0.1925 (classification: 0.083, bbox_regression: 0.110)
+    Batch [100/247] Loss: 0.1552 (classification: 0.063, bbox_regression: 0.092)
+    Batch [110/247] Loss: 0.2173 (classification: 0.090, bbox_regression: 0.128)
+    Batch [120/247] Loss: 0.1872 (classification: 0.097, bbox_regression: 0.091)
+    Batch [130/247] Loss: 0.1793 (classification: 0.081, bbox_regression: 0.099)
+    Batch [140/247] Loss: 0.1430 (classification: 0.060, bbox_regression: 0.083)
+    Batch [150/247] Loss: 0.1101 (classification: 0.041, bbox_regression: 0.069)
+    Batch [160/247] Loss: 0.1758 (classification: 0.073, bbox_regression: 0.103)
+    Batch [170/247] Loss: 0.1395 (classification: 0.049, bbox_regression: 0.090)
+    Batch [180/247] Loss: 0.1237 (classification: 0.044, bbox_regression: 0.080)
+    Batch [190/247] Loss: 0.1803 (classification: 0.075, bbox_regression: 0.105)
+    Batch [200/247] Loss: 0.1215 (classification: 0.051, bbox_regression: 0.070)
+    Batch [210/247] Loss: 0.2337 (classification: 0.105, bbox_regression: 0.129)
+    Batch [220/247] Loss: 0.1172 (classification: 0.041, bbox_regression: 0.077)
+    Batch [230/247] Loss: 0.1473 (classification: 0.058, bbox_regression: 0.089)
+    Batch [240/247] Loss: 0.1359 (classification: 0.054, bbox_regression: 0.082)
+  Train Loss: 0.1596
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.20s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=2.82s).
+Accumulating evaluation results...
+DONE (t=0.26s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.591
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.825
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.621
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.527
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.749
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.443
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.122
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.623
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.680
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.630
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.844
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.454
+  Val mAP@[.50:.95]: 0.5913
+  Val AP@.50:        0.8250
+  ✓ Saved best checkpoint (mAP=0.5913)
+
+Epoch [15/15] (lr=0.000055)
+    Batch [10/247] Loss: 0.1276 (classification: 0.058, bbox_regression: 0.069)
+    Batch [20/247] Loss: 0.1550 (classification: 0.060, bbox_regression: 0.095)
+    Batch [30/247] Loss: 0.1142 (classification: 0.038, bbox_regression: 0.077)
+    Batch [40/247] Loss: 0.1888 (classification: 0.082, bbox_regression: 0.107)
+    Batch [50/247] Loss: 0.1767 (classification: 0.071, bbox_regression: 0.106)
+    Batch [60/247] Loss: 0.1226 (classification: 0.042, bbox_regression: 0.081)
+    Batch [70/247] Loss: 0.1476 (classification: 0.055, bbox_regression: 0.092)
+    Batch [80/247] Loss: 0.1997 (classification: 0.085, bbox_regression: 0.115)
+    Batch [90/247] Loss: 0.1475 (classification: 0.059, bbox_regression: 0.088)
+    Batch [100/247] Loss: 0.1784 (classification: 0.089, bbox_regression: 0.089)
+    Batch [110/247] Loss: 0.2016 (classification: 0.083, bbox_regression: 0.119)
+    Batch [120/247] Loss: 0.1275 (classification: 0.047, bbox_regression: 0.080)
+    Batch [130/247] Loss: 0.1518 (classification: 0.062, bbox_regression: 0.090)
+    Batch [140/247] Loss: 0.1192 (classification: 0.043, bbox_regression: 0.076)
+    Batch [150/247] Loss: 0.1038 (classification: 0.045, bbox_regression: 0.059)
+    Batch [160/247] Loss: 0.1533 (classification: 0.062, bbox_regression: 0.091)
+    Batch [170/247] Loss: 0.1942 (classification: 0.085, bbox_regression: 0.110)
+    Batch [180/247] Loss: 0.1740 (classification: 0.075, bbox_regression: 0.099)
+    Batch [190/247] Loss: 0.1990 (classification: 0.089, bbox_regression: 0.109)
+    Batch [200/247] Loss: 0.1325 (classification: 0.049, bbox_regression: 0.084)
+    Batch [210/247] Loss: 0.1408 (classification: 0.060, bbox_regression: 0.081)
+    Batch [220/247] Loss: 0.1403 (classification: 0.050, bbox_regression: 0.091)
+    Batch [230/247] Loss: 0.1793 (classification: 0.064, bbox_regression: 0.115)
+    Batch [240/247] Loss: 0.2171 (classification: 0.087, bbox_regression: 0.130)
+  Train Loss: 0.1571
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.20s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=2.96s).
+Accumulating evaluation results...
+DONE (t=0.28s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.590
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.824
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.619
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.526
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.749
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.442
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.122
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.622
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.678
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.629
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.844
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.453
+  Val mAP@[.50:.95]: 0.5901
+  Val AP@.50:        0.8235
+
+Training complete. Best mAP@[.50:.95]: 0.5913

@@ -1,0 +1,4 @@
+Loaded config from: config.yaml
+Using device: cuda
+Train images: 985 | Val images: 422
+Model: fasterrcnn_resnet50 | Params: 41,081,886

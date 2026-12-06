@@ -57,13 +57,14 @@ def train_one_epoch(model, dataloader, optimizer, device, log_interval=10):
     #   Step 2: Move targets to the device. Each target is a dict of
     #           tensors. Use a list comprehension that loops over each
     #           target dict and moves every value to the device.
-    targets = None # TODO: Remove "None" and add your code. Hint: Use list comprehension to loop through the targets(dictionary) in the batch and move all the values to device using .to(device)
-    #
+    # TODO: Remove "None" and add your code. Hint: Use list comprehension to loop through the targets(dictionary) in the batch and move all the values to device using .to(device)
+    targets = [{k: v.to(device) for k, v in t.items()} for t in targets]
+    
     #   Step 3: Forward pass. In training mode, pass BOTH images and
     #           targets to the model. It returns a loss_dict. The keys
     #           differ by model (CNN models return 4 losses, RT-DETR
     #           returns 1), but the code handles all of them the same way.
-    loss_dict = model(images, targets)
+    loss_dict = model(images, targets) # Loss-Dictionary because there are multiple types
     #
     #   Step 4: Compute total_loss by summing all values in loss_dict (sum()).
     total_loss = sum(loss_dict.values())
@@ -111,7 +112,11 @@ def main(config_path):
     )
 
   # TODO: get the validation dataset, similar to train dataset, use the correct transforms!
-  val_dataset = None
+  val_dataset = PhenoBenchDetectionDataset(
+        root_dir=os.path.join(data_root, "val"),
+        annotation_file=os.path.join(data_root, "annotations", "val.json"),
+        transforms=get_val_transforms(),
+    )
 
   train_loader = DataLoader(
         train_dataset, batch_size=config["data"]["batch_size"],
@@ -120,7 +125,11 @@ def main(config_path):
     )
    # TODO: create the validation dataloader, similar to train loader, use the val_dataset instead of train_dataset
    #       everything else stays the same
-  val_loader = None
+  val_loader = DataLoader(
+        val_dataset, batch_size=config["data"]["batch_size"],
+        shuffle=True, num_workers=config["data"]["num_workers"],
+        collate_fn=collate_fn,
+    )
 
   print(f"Train images: {len(train_dataset)} | Val images: {len(val_dataset)}")
 
@@ -129,9 +138,9 @@ def main(config_path):
   # TODO: Remove "None" in the below line of code and extract "name", "num_classes", and
   #       "pretrained" values from config["model"].
   model = get_detection_model(
-    name = None,
-    num_classes = None,
-    pretrained = None,
+    name = config["model"]["name"],
+    num_classes = config["model"]["num_classes"],
+    pretrained = config["model"]["pretrained"],
   ).to(device)
 
   print(f"Model: {config['model']['name']} | Params: {count_parameters(model):,}")
@@ -159,7 +168,12 @@ def main(config_path):
             weight_decay=config["training"]["weight_decay"],
         )
   else:
-        optimizer = None # TODO: Remove "None" and write your code to load SGD optimizer. Note there is an extra argument "momentum".
+        optimizer = torch.optim.SGD( # TODO: Remove "None" and write your code to load SGD optimizer. Note there is an extra argument "momentum".
+            params,
+            lr=config["training"]["learning_rate"],
+            weight_decay=config["training"]["weight_decay"],
+            momentum=config["training"]["momentum"],
+        ) 
 
   # --- LR Scheduler (do not modify) ---
   num_epochs = config["training"]["epochs"]

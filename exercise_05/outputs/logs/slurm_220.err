@@ -1,0 +1,14 @@
+/opt/conda_envs/course_env/lib/python3.10/site-packages/torch/utils/data/dataloader.py:624: UserWarning: This DataLoader will create 4 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+Downloading: "https://download.pytorch.org/models/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth" to /home/hswts130374/.cache/torch/hub/checkpoints/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth
+  0%|          | 0.00/160M [00:00<?, ?B/s]  7%|▋         | 11.6M/160M [00:00<00:01, 122MB/s] 29%|██▉       | 47.0M/160M [00:00<00:00, 268MB/s] 53%|█████▎    | 85.0M/160M [00:00<00:00, 328MB/s] 77%|███████▋  | 123M/160M [00:00<00:00, 357MB/s] 100%|██████████| 160M/160M [00:00<00:00, 337MB/s]
+Traceback (most recent call last):
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_05/src/train.py", line 231, in <module>
+    main(args.config)
+  File "/home/hswts130374/AI2-exercise-tasks/exercise_05/src/train.py", line 175, in main
+    scheduler = CosineAnnealingLR(optimizer, T_max=num_epochs)
+  File "/opt/conda_envs/course_env/lib/python3.10/site-packages/torch/optim/lr_scheduler.py", line 1101, in __init__
+    super().__init__(optimizer, last_epoch, verbose)
+  File "/opt/conda_envs/course_env/lib/python3.10/site-packages/torch/optim/lr_scheduler.py", line 102, in __init__
+    raise TypeError(f"{type(optimizer).__name__} is not an Optimizer")
+TypeError: NoneType is not an Optimizer

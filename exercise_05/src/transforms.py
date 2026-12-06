@@ -57,7 +57,7 @@ class RandomHorizontalFlip:
     def __call__(self, image, target):
         #   Step 1: Generate a random number (random.random()) and only
         #           proceed if it falls below self.prob.
-        rand_num = random.random()
+        rand_num = random.random() # Random Number under 0.5  - 50% der Bilder geflippt nicht alle
         
         #   Step 2: Flip the image using F.hflip().
         if rand_num < self.prob:
@@ -68,9 +68,9 @@ class RandomHorizontalFlip:
             #           transform ordering — check which type it is and
             #           use .width (PIL) or .shape[-1] (tensor) accordingly.
             if isinstance(image, torch.Tensor):
-                    width = image.shape[-1]
-                else:
-                    width = image.width
+                width = image.shape[-1]
+            else:
+                width = image.width
                 
             #   Step 4: Mirror the bounding boxes.
             boxes = target["boxes"]

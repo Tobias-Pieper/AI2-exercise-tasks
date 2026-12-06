@@ -1,0 +1,831 @@
+Loaded config from: config.yaml
+Using device: cuda
+Train images: 985 | Val images: 422
+Model: fasterrcnn_resnet50 | Params: 41,081,886
+
+Epoch [1/15] (lr=0.005000)
+    Batch [10/247] Loss: 1.8018 (loss_classifier: 0.440, loss_box_reg: 0.513, loss_objectness: 0.521, loss_rpn_box_reg: 0.328)
+    Batch [20/247] Loss: 1.6491 (loss_classifier: 0.507, loss_box_reg: 0.709, loss_objectness: 0.318, loss_rpn_box_reg: 0.115)
+    Batch [30/247] Loss: 1.3234 (loss_classifier: 0.329, loss_box_reg: 0.559, loss_objectness: 0.248, loss_rpn_box_reg: 0.187)
+    Batch [40/247] Loss: 1.3276 (loss_classifier: 0.360, loss_box_reg: 0.482, loss_objectness: 0.289, loss_rpn_box_reg: 0.197)
+    Batch [50/247] Loss: 0.9314 (loss_classifier: 0.260, loss_box_reg: 0.377, loss_objectness: 0.113, loss_rpn_box_reg: 0.180)
+    Batch [60/247] Loss: 0.9728 (loss_classifier: 0.260, loss_box_reg: 0.406, loss_objectness: 0.161, loss_rpn_box_reg: 0.147)
+    Batch [70/247] Loss: 0.9133 (loss_classifier: 0.284, loss_box_reg: 0.397, loss_objectness: 0.076, loss_rpn_box_reg: 0.156)
+    Batch [80/247] Loss: 1.1723 (loss_classifier: 0.400, loss_box_reg: 0.499, loss_objectness: 0.132, loss_rpn_box_reg: 0.141)
+    Batch [90/247] Loss: 0.9473 (loss_classifier: 0.295, loss_box_reg: 0.368, loss_objectness: 0.161, loss_rpn_box_reg: 0.123)
+    Batch [100/247] Loss: 0.7166 (loss_classifier: 0.209, loss_box_reg: 0.288, loss_objectness: 0.094, loss_rpn_box_reg: 0.126)
+    Batch [110/247] Loss: 1.0600 (loss_classifier: 0.317, loss_box_reg: 0.464, loss_objectness: 0.091, loss_rpn_box_reg: 0.187)
+    Batch [120/247] Loss: 0.9971 (loss_classifier: 0.307, loss_box_reg: 0.387, loss_objectness: 0.154, loss_rpn_box_reg: 0.149)
+    Batch [130/247] Loss: 0.8685 (loss_classifier: 0.271, loss_box_reg: 0.407, loss_objectness: 0.086, loss_rpn_box_reg: 0.105)
+    Batch [140/247] Loss: 0.8517 (loss_classifier: 0.271, loss_box_reg: 0.376, loss_objectness: 0.096, loss_rpn_box_reg: 0.109)
+    Batch [150/247] Loss: 0.8649 (loss_classifier: 0.269, loss_box_reg: 0.424, loss_objectness: 0.072, loss_rpn_box_reg: 0.100)
+    Batch [160/247] Loss: 0.7936 (loss_classifier: 0.225, loss_box_reg: 0.343, loss_objectness: 0.074, loss_rpn_box_reg: 0.152)
+    Batch [170/247] Loss: 0.6420 (loss_classifier: 0.199, loss_box_reg: 0.280, loss_objectness: 0.087, loss_rpn_box_reg: 0.076)
+    Batch [180/247] Loss: 0.7894 (loss_classifier: 0.227, loss_box_reg: 0.308, loss_objectness: 0.108, loss_rpn_box_reg: 0.147)
+    Batch [190/247] Loss: 0.8107 (loss_classifier: 0.251, loss_box_reg: 0.361, loss_objectness: 0.089, loss_rpn_box_reg: 0.110)
+    Batch [200/247] Loss: 0.7030 (loss_classifier: 0.232, loss_box_reg: 0.304, loss_objectness: 0.096, loss_rpn_box_reg: 0.071)
+    Batch [210/247] Loss: 0.8453 (loss_classifier: 0.255, loss_box_reg: 0.379, loss_objectness: 0.071, loss_rpn_box_reg: 0.141)
+    Batch [220/247] Loss: 0.6930 (loss_classifier: 0.190, loss_box_reg: 0.302, loss_objectness: 0.091, loss_rpn_box_reg: 0.110)
+    Batch [230/247] Loss: 0.7460 (loss_classifier: 0.227, loss_box_reg: 0.349, loss_objectness: 0.042, loss_rpn_box_reg: 0.128)
+    Batch [240/247] Loss: 0.7176 (loss_classifier: 0.267, loss_box_reg: 0.317, loss_objectness: 0.050, loss_rpn_box_reg: 0.084)
+  Train Loss: 0.9772
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.16s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.58s).
+Accumulating evaluation results...
+DONE (t=0.15s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.446
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.716
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.459
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.373
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.569
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.364
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.093
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.509
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.572
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.524
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.675
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.391
+  Val mAP@[.50:.95]: 0.4464
+  Val AP@.50:        0.7161
+  ✓ Saved best checkpoint (mAP=0.4464)
+
+Epoch [2/15] (lr=0.004945)
+    Batch [10/247] Loss: 0.6248 (loss_classifier: 0.202, loss_box_reg: 0.336, loss_objectness: 0.048, loss_rpn_box_reg: 0.039)
+    Batch [20/247] Loss: 0.5893 (loss_classifier: 0.176, loss_box_reg: 0.257, loss_objectness: 0.074, loss_rpn_box_reg: 0.082)
+    Batch [30/247] Loss: 0.8248 (loss_classifier: 0.191, loss_box_reg: 0.314, loss_objectness: 0.211, loss_rpn_box_reg: 0.108)
+    Batch [40/247] Loss: 0.5339 (loss_classifier: 0.162, loss_box_reg: 0.243, loss_objectness: 0.079, loss_rpn_box_reg: 0.049)
+    Batch [50/247] Loss: 0.5553 (loss_classifier: 0.173, loss_box_reg: 0.288, loss_objectness: 0.029, loss_rpn_box_reg: 0.065)
+    Batch [60/247] Loss: 0.6115 (loss_classifier: 0.206, loss_box_reg: 0.271, loss_objectness: 0.071, loss_rpn_box_reg: 0.064)
+    Batch [70/247] Loss: 0.7742 (loss_classifier: 0.251, loss_box_reg: 0.343, loss_objectness: 0.085, loss_rpn_box_reg: 0.095)
+    Batch [80/247] Loss: 0.7588 (loss_classifier: 0.204, loss_box_reg: 0.315, loss_objectness: 0.105, loss_rpn_box_reg: 0.135)
+    Batch [90/247] Loss: 0.6768 (loss_classifier: 0.183, loss_box_reg: 0.312, loss_objectness: 0.079, loss_rpn_box_reg: 0.102)
+    Batch [100/247] Loss: 0.6425 (loss_classifier: 0.202, loss_box_reg: 0.272, loss_objectness: 0.056, loss_rpn_box_reg: 0.112)
+    Batch [110/247] Loss: 0.5677 (loss_classifier: 0.200, loss_box_reg: 0.278, loss_objectness: 0.029, loss_rpn_box_reg: 0.062)
+    Batch [120/247] Loss: 0.6791 (loss_classifier: 0.207, loss_box_reg: 0.324, loss_objectness: 0.064, loss_rpn_box_reg: 0.085)
+    Batch [130/247] Loss: 0.6538 (loss_classifier: 0.232, loss_box_reg: 0.269, loss_objectness: 0.056, loss_rpn_box_reg: 0.096)
+    Batch [140/247] Loss: 0.7182 (loss_classifier: 0.192, loss_box_reg: 0.281, loss_objectness: 0.130, loss_rpn_box_reg: 0.115)
+    Batch [150/247] Loss: 0.5385 (loss_classifier: 0.166, loss_box_reg: 0.262, loss_objectness: 0.053, loss_rpn_box_reg: 0.057)
+    Batch [160/247] Loss: 0.6578 (loss_classifier: 0.181, loss_box_reg: 0.278, loss_objectness: 0.050, loss_rpn_box_reg: 0.149)
+    Batch [170/247] Loss: 0.3950 (loss_classifier: 0.122, loss_box_reg: 0.191, loss_objectness: 0.033, loss_rpn_box_reg: 0.049)
+    Batch [180/247] Loss: 0.5930 (loss_classifier: 0.180, loss_box_reg: 0.294, loss_objectness: 0.026, loss_rpn_box_reg: 0.093)
+    Batch [190/247] Loss: 0.8665 (loss_classifier: 0.296, loss_box_reg: 0.402, loss_objectness: 0.067, loss_rpn_box_reg: 0.102)
+    Batch [200/247] Loss: 0.6161 (loss_classifier: 0.181, loss_box_reg: 0.280, loss_objectness: 0.059, loss_rpn_box_reg: 0.096)
+    Batch [210/247] Loss: 0.6904 (loss_classifier: 0.224, loss_box_reg: 0.325, loss_objectness: 0.062, loss_rpn_box_reg: 0.079)
+    Batch [220/247] Loss: 0.8017 (loss_classifier: 0.240, loss_box_reg: 0.395, loss_objectness: 0.064, loss_rpn_box_reg: 0.102)
+    Batch [230/247] Loss: 0.6257 (loss_classifier: 0.177, loss_box_reg: 0.265, loss_objectness: 0.050, loss_rpn_box_reg: 0.134)
+    Batch [240/247] Loss: 0.6671 (loss_classifier: 0.186, loss_box_reg: 0.292, loss_objectness: 0.069, loss_rpn_box_reg: 0.120)
+  Train Loss: 0.6571
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.15s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.36s).
+Accumulating evaluation results...
+DONE (t=0.14s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.483
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.762
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.517
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.422
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.644
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.465
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.103
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.535
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.582
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.533
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.722
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.749
+  Val mAP@[.50:.95]: 0.4830
+  Val AP@.50:        0.7616
+  ✓ Saved best checkpoint (mAP=0.4830)
+
+Epoch [3/15] (lr=0.004784)
+    Batch [10/247] Loss: 0.6196 (loss_classifier: 0.151, loss_box_reg: 0.239, loss_objectness: 0.087, loss_rpn_box_reg: 0.142)
+    Batch [20/247] Loss: 0.6556 (loss_classifier: 0.199, loss_box_reg: 0.311, loss_objectness: 0.045, loss_rpn_box_reg: 0.100)
+    Batch [30/247] Loss: 0.6495 (loss_classifier: 0.172, loss_box_reg: 0.244, loss_objectness: 0.095, loss_rpn_box_reg: 0.138)
+    Batch [40/247] Loss: 0.4536 (loss_classifier: 0.127, loss_box_reg: 0.248, loss_objectness: 0.024, loss_rpn_box_reg: 0.054)
+    Batch [50/247] Loss: 0.4985 (loss_classifier: 0.139, loss_box_reg: 0.256, loss_objectness: 0.025, loss_rpn_box_reg: 0.078)
+    Batch [60/247] Loss: 0.4768 (loss_classifier: 0.174, loss_box_reg: 0.226, loss_objectness: 0.025, loss_rpn_box_reg: 0.051)
+    Batch [70/247] Loss: 0.5530 (loss_classifier: 0.183, loss_box_reg: 0.286, loss_objectness: 0.033, loss_rpn_box_reg: 0.051)
+    Batch [80/247] Loss: 0.6856 (loss_classifier: 0.210, loss_box_reg: 0.351, loss_objectness: 0.037, loss_rpn_box_reg: 0.088)
+    Batch [90/247] Loss: 0.8243 (loss_classifier: 0.237, loss_box_reg: 0.360, loss_objectness: 0.043, loss_rpn_box_reg: 0.184)
+    Batch [100/247] Loss: 0.5608 (loss_classifier: 0.172, loss_box_reg: 0.277, loss_objectness: 0.026, loss_rpn_box_reg: 0.086)
+    Batch [110/247] Loss: 0.5356 (loss_classifier: 0.119, loss_box_reg: 0.220, loss_objectness: 0.028, loss_rpn_box_reg: 0.169)
+    Batch [120/247] Loss: 0.4669 (loss_classifier: 0.130, loss_box_reg: 0.266, loss_objectness: 0.022, loss_rpn_box_reg: 0.049)
+    Batch [130/247] Loss: 0.4475 (loss_classifier: 0.134, loss_box_reg: 0.212, loss_objectness: 0.038, loss_rpn_box_reg: 0.064)
+    Batch [140/247] Loss: 0.6529 (loss_classifier: 0.182, loss_box_reg: 0.266, loss_objectness: 0.114, loss_rpn_box_reg: 0.091)
+    Batch [150/247] Loss: 0.5991 (loss_classifier: 0.184, loss_box_reg: 0.238, loss_objectness: 0.077, loss_rpn_box_reg: 0.100)
+    Batch [160/247] Loss: 0.6777 (loss_classifier: 0.213, loss_box_reg: 0.305, loss_objectness: 0.049, loss_rpn_box_reg: 0.111)
+    Batch [170/247] Loss: 0.4910 (loss_classifier: 0.145, loss_box_reg: 0.243, loss_objectness: 0.035, loss_rpn_box_reg: 0.068)
+    Batch [180/247] Loss: 0.5355 (loss_classifier: 0.156, loss_box_reg: 0.247, loss_objectness: 0.029, loss_rpn_box_reg: 0.103)
+    Batch [190/247] Loss: 0.5810 (loss_classifier: 0.136, loss_box_reg: 0.270, loss_objectness: 0.083, loss_rpn_box_reg: 0.092)
+    Batch [200/247] Loss: 0.4959 (loss_classifier: 0.174, loss_box_reg: 0.233, loss_objectness: 0.033, loss_rpn_box_reg: 0.056)
+    Batch [210/247] Loss: 0.6269 (loss_classifier: 0.168, loss_box_reg: 0.271, loss_objectness: 0.061, loss_rpn_box_reg: 0.127)
+    Batch [220/247] Loss: 0.6069 (loss_classifier: 0.184, loss_box_reg: 0.260, loss_objectness: 0.056, loss_rpn_box_reg: 0.106)
+    Batch [230/247] Loss: 0.3654 (loss_classifier: 0.107, loss_box_reg: 0.182, loss_objectness: 0.029, loss_rpn_box_reg: 0.047)
+    Batch [240/247] Loss: 0.4909 (loss_classifier: 0.152, loss_box_reg: 0.241, loss_objectness: 0.030, loss_rpn_box_reg: 0.068)
+  Train Loss: 0.5713
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.16s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.10s).
+Accumulating evaluation results...
+DONE (t=0.11s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.533
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.817
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.574
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.479
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.685
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.390
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.108
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.576
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.617
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.576
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.742
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.407
+  Val mAP@[.50:.95]: 0.5335
+  Val AP@.50:        0.8170
+  ✓ Saved best checkpoint (mAP=0.5335)
+
+Epoch [4/15] (lr=0.004523)
+    Batch [10/247] Loss: 0.4594 (loss_classifier: 0.140, loss_box_reg: 0.221, loss_objectness: 0.026, loss_rpn_box_reg: 0.073)
+    Batch [20/247] Loss: 0.3256 (loss_classifier: 0.083, loss_box_reg: 0.154, loss_objectness: 0.023, loss_rpn_box_reg: 0.065)
+    Batch [30/247] Loss: 0.4979 (loss_classifier: 0.151, loss_box_reg: 0.248, loss_objectness: 0.022, loss_rpn_box_reg: 0.077)
+    Batch [40/247] Loss: 0.5537 (loss_classifier: 0.135, loss_box_reg: 0.313, loss_objectness: 0.013, loss_rpn_box_reg: 0.092)
+    Batch [50/247] Loss: 0.6127 (loss_classifier: 0.161, loss_box_reg: 0.280, loss_objectness: 0.045, loss_rpn_box_reg: 0.127)
+    Batch [60/247] Loss: 0.5372 (loss_classifier: 0.165, loss_box_reg: 0.257, loss_objectness: 0.025, loss_rpn_box_reg: 0.089)
+    Batch [70/247] Loss: 0.5285 (loss_classifier: 0.208, loss_box_reg: 0.264, loss_objectness: 0.028, loss_rpn_box_reg: 0.029)
+    Batch [80/247] Loss: 0.4859 (loss_classifier: 0.159, loss_box_reg: 0.261, loss_objectness: 0.026, loss_rpn_box_reg: 0.039)
+    Batch [90/247] Loss: 0.4839 (loss_classifier: 0.138, loss_box_reg: 0.243, loss_objectness: 0.027, loss_rpn_box_reg: 0.075)
+    Batch [100/247] Loss: 0.6613 (loss_classifier: 0.182, loss_box_reg: 0.278, loss_objectness: 0.046, loss_rpn_box_reg: 0.155)
+    Batch [110/247] Loss: 0.4566 (loss_classifier: 0.143, loss_box_reg: 0.219, loss_objectness: 0.020, loss_rpn_box_reg: 0.074)
+    Batch [120/247] Loss: 0.4136 (loss_classifier: 0.105, loss_box_reg: 0.201, loss_objectness: 0.016, loss_rpn_box_reg: 0.091)
+    Batch [130/247] Loss: 0.4309 (loss_classifier: 0.112, loss_box_reg: 0.235, loss_objectness: 0.015, loss_rpn_box_reg: 0.068)
+    Batch [140/247] Loss: 0.5419 (loss_classifier: 0.173, loss_box_reg: 0.273, loss_objectness: 0.034, loss_rpn_box_reg: 0.061)
+    Batch [150/247] Loss: 0.4513 (loss_classifier: 0.133, loss_box_reg: 0.259, loss_objectness: 0.019, loss_rpn_box_reg: 0.040)
+    Batch [160/247] Loss: 0.5458 (loss_classifier: 0.128, loss_box_reg: 0.235, loss_objectness: 0.054, loss_rpn_box_reg: 0.129)
+    Batch [170/247] Loss: 0.6176 (loss_classifier: 0.185, loss_box_reg: 0.283, loss_objectness: 0.039, loss_rpn_box_reg: 0.111)
+    Batch [180/247] Loss: 0.3710 (loss_classifier: 0.125, loss_box_reg: 0.176, loss_objectness: 0.050, loss_rpn_box_reg: 0.020)
+    Batch [190/247] Loss: 0.5724 (loss_classifier: 0.134, loss_box_reg: 0.212, loss_objectness: 0.053, loss_rpn_box_reg: 0.173)
+    Batch [200/247] Loss: 0.3674 (loss_classifier: 0.094, loss_box_reg: 0.210, loss_objectness: 0.014, loss_rpn_box_reg: 0.049)
+    Batch [210/247] Loss: 0.4835 (loss_classifier: 0.123, loss_box_reg: 0.257, loss_objectness: 0.023, loss_rpn_box_reg: 0.080)
+    Batch [220/247] Loss: 0.4484 (loss_classifier: 0.139, loss_box_reg: 0.211, loss_objectness: 0.025, loss_rpn_box_reg: 0.074)
+    Batch [230/247] Loss: 0.4831 (loss_classifier: 0.127, loss_box_reg: 0.223, loss_objectness: 0.034, loss_rpn_box_reg: 0.099)
+    Batch [240/247] Loss: 0.4892 (loss_classifier: 0.127, loss_box_reg: 0.263, loss_objectness: 0.022, loss_rpn_box_reg: 0.078)
+  Train Loss: 0.5130
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.07s).
+Accumulating evaluation results...
+DONE (t=0.11s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.553
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.829
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.590
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.496
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.703
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.556
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.112
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.591
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.630
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.586
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.740
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.573
+  Val mAP@[.50:.95]: 0.5535
+  Val AP@.50:        0.8289
+  ✓ Saved best checkpoint (mAP=0.5535)
+
+Epoch [5/15] (lr=0.004173)
+    Batch [10/247] Loss: 0.5921 (loss_classifier: 0.160, loss_box_reg: 0.272, loss_objectness: 0.032, loss_rpn_box_reg: 0.129)
+    Batch [20/247] Loss: 0.5741 (loss_classifier: 0.167, loss_box_reg: 0.306, loss_objectness: 0.032, loss_rpn_box_reg: 0.070)
+    Batch [30/247] Loss: 0.4137 (loss_classifier: 0.133, loss_box_reg: 0.207, loss_objectness: 0.023, loss_rpn_box_reg: 0.051)
+    Batch [40/247] Loss: 0.5094 (loss_classifier: 0.171, loss_box_reg: 0.229, loss_objectness: 0.012, loss_rpn_box_reg: 0.097)
+    Batch [50/247] Loss: 0.5710 (loss_classifier: 0.174, loss_box_reg: 0.219, loss_objectness: 0.035, loss_rpn_box_reg: 0.142)
+    Batch [60/247] Loss: 0.3651 (loss_classifier: 0.112, loss_box_reg: 0.193, loss_objectness: 0.020, loss_rpn_box_reg: 0.040)
+    Batch [70/247] Loss: 0.5614 (loss_classifier: 0.173, loss_box_reg: 0.255, loss_objectness: 0.052, loss_rpn_box_reg: 0.082)
+    Batch [80/247] Loss: 0.4480 (loss_classifier: 0.144, loss_box_reg: 0.241, loss_objectness: 0.019, loss_rpn_box_reg: 0.044)
+    Batch [90/247] Loss: 0.5313 (loss_classifier: 0.154, loss_box_reg: 0.235, loss_objectness: 0.047, loss_rpn_box_reg: 0.096)
+    Batch [100/247] Loss: 0.4350 (loss_classifier: 0.108, loss_box_reg: 0.214, loss_objectness: 0.017, loss_rpn_box_reg: 0.095)
+    Batch [110/247] Loss: 0.4421 (loss_classifier: 0.120, loss_box_reg: 0.187, loss_objectness: 0.094, loss_rpn_box_reg: 0.042)
+    Batch [120/247] Loss: 0.5443 (loss_classifier: 0.139, loss_box_reg: 0.245, loss_objectness: 0.055, loss_rpn_box_reg: 0.105)
+    Batch [130/247] Loss: 0.3567 (loss_classifier: 0.103, loss_box_reg: 0.214, loss_objectness: 0.015, loss_rpn_box_reg: 0.024)
+    Batch [140/247] Loss: 0.4259 (loss_classifier: 0.106, loss_box_reg: 0.236, loss_objectness: 0.017, loss_rpn_box_reg: 0.067)
+    Batch [150/247] Loss: 0.4699 (loss_classifier: 0.136, loss_box_reg: 0.237, loss_objectness: 0.024, loss_rpn_box_reg: 0.073)
+    Batch [160/247] Loss: 0.5643 (loss_classifier: 0.117, loss_box_reg: 0.239, loss_objectness: 0.038, loss_rpn_box_reg: 0.170)
+    Batch [170/247] Loss: 0.3504 (loss_classifier: 0.116, loss_box_reg: 0.168, loss_objectness: 0.020, loss_rpn_box_reg: 0.047)
+    Batch [180/247] Loss: 0.4708 (loss_classifier: 0.131, loss_box_reg: 0.249, loss_objectness: 0.020, loss_rpn_box_reg: 0.071)
+    Batch [190/247] Loss: 0.3861 (loss_classifier: 0.097, loss_box_reg: 0.212, loss_objectness: 0.023, loss_rpn_box_reg: 0.054)
+    Batch [200/247] Loss: 0.5874 (loss_classifier: 0.192, loss_box_reg: 0.265, loss_objectness: 0.037, loss_rpn_box_reg: 0.093)
+    Batch [210/247] Loss: 0.4826 (loss_classifier: 0.150, loss_box_reg: 0.262, loss_objectness: 0.007, loss_rpn_box_reg: 0.064)
+    Batch [220/247] Loss: 0.3870 (loss_classifier: 0.122, loss_box_reg: 0.202, loss_objectness: 0.020, loss_rpn_box_reg: 0.043)
+    Batch [230/247] Loss: 0.3446 (loss_classifier: 0.110, loss_box_reg: 0.155, loss_objectness: 0.018, loss_rpn_box_reg: 0.061)
+    Batch [240/247] Loss: 0.5769 (loss_classifier: 0.157, loss_box_reg: 0.270, loss_objectness: 0.025, loss_rpn_box_reg: 0.125)
+  Train Loss: 0.4683
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.04s).
+Accumulating evaluation results...
+DONE (t=0.11s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.575
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.846
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.604
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.515
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.767
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.727
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.113
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.608
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.650
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.603
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.811
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.742
+  Val mAP@[.50:.95]: 0.5748
+  Val AP@.50:        0.8462
+  ✓ Saved best checkpoint (mAP=0.5748)
+
+Epoch [6/15] (lr=0.003750)
+    Batch [10/247] Loss: 0.3170 (loss_classifier: 0.084, loss_box_reg: 0.183, loss_objectness: 0.009, loss_rpn_box_reg: 0.042)
+    Batch [20/247] Loss: 0.4195 (loss_classifier: 0.124, loss_box_reg: 0.207, loss_objectness: 0.018, loss_rpn_box_reg: 0.069)
+    Batch [30/247] Loss: 0.4738 (loss_classifier: 0.117, loss_box_reg: 0.229, loss_objectness: 0.076, loss_rpn_box_reg: 0.051)
+    Batch [40/247] Loss: 0.3558 (loss_classifier: 0.115, loss_box_reg: 0.196, loss_objectness: 0.014, loss_rpn_box_reg: 0.030)
+    Batch [50/247] Loss: 0.3883 (loss_classifier: 0.102, loss_box_reg: 0.188, loss_objectness: 0.022, loss_rpn_box_reg: 0.076)
+    Batch [60/247] Loss: 0.4481 (loss_classifier: 0.126, loss_box_reg: 0.241, loss_objectness: 0.017, loss_rpn_box_reg: 0.064)
+    Batch [70/247] Loss: 0.5578 (loss_classifier: 0.171, loss_box_reg: 0.277, loss_objectness: 0.021, loss_rpn_box_reg: 0.089)
+    Batch [80/247] Loss: 0.3602 (loss_classifier: 0.089, loss_box_reg: 0.191, loss_objectness: 0.005, loss_rpn_box_reg: 0.076)
+    Batch [90/247] Loss: 0.4662 (loss_classifier: 0.140, loss_box_reg: 0.237, loss_objectness: 0.018, loss_rpn_box_reg: 0.070)
+    Batch [100/247] Loss: 0.5124 (loss_classifier: 0.161, loss_box_reg: 0.263, loss_objectness: 0.017, loss_rpn_box_reg: 0.073)
+    Batch [110/247] Loss: 0.5528 (loss_classifier: 0.144, loss_box_reg: 0.224, loss_objectness: 0.034, loss_rpn_box_reg: 0.151)
+    Batch [120/247] Loss: 0.4991 (loss_classifier: 0.154, loss_box_reg: 0.237, loss_objectness: 0.039, loss_rpn_box_reg: 0.069)
+    Batch [130/247] Loss: 0.4553 (loss_classifier: 0.143, loss_box_reg: 0.225, loss_objectness: 0.020, loss_rpn_box_reg: 0.068)
+    Batch [140/247] Loss: 0.4224 (loss_classifier: 0.122, loss_box_reg: 0.237, loss_objectness: 0.006, loss_rpn_box_reg: 0.058)
+    Batch [150/247] Loss: 0.3932 (loss_classifier: 0.107, loss_box_reg: 0.205, loss_objectness: 0.013, loss_rpn_box_reg: 0.068)
+    Batch [160/247] Loss: 0.5941 (loss_classifier: 0.174, loss_box_reg: 0.265, loss_objectness: 0.036, loss_rpn_box_reg: 0.119)
+    Batch [170/247] Loss: 0.4116 (loss_classifier: 0.123, loss_box_reg: 0.231, loss_objectness: 0.009, loss_rpn_box_reg: 0.049)
+    Batch [180/247] Loss: 0.4029 (loss_classifier: 0.107, loss_box_reg: 0.233, loss_objectness: 0.019, loss_rpn_box_reg: 0.044)
+    Batch [190/247] Loss: 0.3654 (loss_classifier: 0.110, loss_box_reg: 0.185, loss_objectness: 0.025, loss_rpn_box_reg: 0.046)
+    Batch [200/247] Loss: 0.4740 (loss_classifier: 0.127, loss_box_reg: 0.249, loss_objectness: 0.026, loss_rpn_box_reg: 0.072)
+    Batch [210/247] Loss: 0.4150 (loss_classifier: 0.120, loss_box_reg: 0.218, loss_objectness: 0.015, loss_rpn_box_reg: 0.062)
+    Batch [220/247] Loss: 0.3517 (loss_classifier: 0.114, loss_box_reg: 0.172, loss_objectness: 0.015, loss_rpn_box_reg: 0.050)
+    Batch [230/247] Loss: 0.4270 (loss_classifier: 0.143, loss_box_reg: 0.213, loss_objectness: 0.015, loss_rpn_box_reg: 0.056)
+    Batch [240/247] Loss: 0.5119 (loss_classifier: 0.150, loss_box_reg: 0.226, loss_objectness: 0.020, loss_rpn_box_reg: 0.115)
+  Train Loss: 0.4225
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.97s).
+Accumulating evaluation results...
+DONE (t=0.11s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.590
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.855
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.622
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.535
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.752
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.427
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.116
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.623
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.664
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.620
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.804
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.442
+  Val mAP@[.50:.95]: 0.5895
+  Val AP@.50:        0.8549
+  ✓ Saved best checkpoint (mAP=0.5895)
+
+Epoch [7/15] (lr=0.003273)
+    Batch [10/247] Loss: 0.3406 (loss_classifier: 0.094, loss_box_reg: 0.168, loss_objectness: 0.010, loss_rpn_box_reg: 0.069)
+    Batch [20/247] Loss: 0.4216 (loss_classifier: 0.132, loss_box_reg: 0.207, loss_objectness: 0.019, loss_rpn_box_reg: 0.064)
+    Batch [30/247] Loss: 0.3898 (loss_classifier: 0.099, loss_box_reg: 0.207, loss_objectness: 0.021, loss_rpn_box_reg: 0.063)
+    Batch [40/247] Loss: 0.4700 (loss_classifier: 0.124, loss_box_reg: 0.240, loss_objectness: 0.016, loss_rpn_box_reg: 0.089)
+    Batch [50/247] Loss: 0.3689 (loss_classifier: 0.117, loss_box_reg: 0.208, loss_objectness: 0.015, loss_rpn_box_reg: 0.029)
+    Batch [60/247] Loss: 0.3139 (loss_classifier: 0.079, loss_box_reg: 0.167, loss_objectness: 0.011, loss_rpn_box_reg: 0.057)
+    Batch [70/247] Loss: 0.2363 (loss_classifier: 0.063, loss_box_reg: 0.141, loss_objectness: 0.013, loss_rpn_box_reg: 0.020)
+    Batch [80/247] Loss: 0.3721 (loss_classifier: 0.110, loss_box_reg: 0.180, loss_objectness: 0.014, loss_rpn_box_reg: 0.068)
+    Batch [90/247] Loss: 0.3873 (loss_classifier: 0.096, loss_box_reg: 0.212, loss_objectness: 0.020, loss_rpn_box_reg: 0.058)
+    Batch [100/247] Loss: 0.4014 (loss_classifier: 0.121, loss_box_reg: 0.212, loss_objectness: 0.009, loss_rpn_box_reg: 0.059)
+    Batch [110/247] Loss: 0.2516 (loss_classifier: 0.081, loss_box_reg: 0.145, loss_objectness: 0.009, loss_rpn_box_reg: 0.017)
+    Batch [120/247] Loss: 0.3324 (loss_classifier: 0.102, loss_box_reg: 0.177, loss_objectness: 0.016, loss_rpn_box_reg: 0.037)
+    Batch [130/247] Loss: 0.4081 (loss_classifier: 0.093, loss_box_reg: 0.231, loss_objectness: 0.024, loss_rpn_box_reg: 0.060)
+    Batch [140/247] Loss: 0.3145 (loss_classifier: 0.094, loss_box_reg: 0.143, loss_objectness: 0.029, loss_rpn_box_reg: 0.048)
+    Batch [150/247] Loss: 0.5263 (loss_classifier: 0.127, loss_box_reg: 0.197, loss_objectness: 0.025, loss_rpn_box_reg: 0.178)
+    Batch [160/247] Loss: 0.3202 (loss_classifier: 0.073, loss_box_reg: 0.174, loss_objectness: 0.013, loss_rpn_box_reg: 0.060)
+    Batch [170/247] Loss: 0.3536 (loss_classifier: 0.102, loss_box_reg: 0.180, loss_objectness: 0.012, loss_rpn_box_reg: 0.058)
+    Batch [180/247] Loss: 0.2469 (loss_classifier: 0.066, loss_box_reg: 0.135, loss_objectness: 0.012, loss_rpn_box_reg: 0.034)
+    Batch [190/247] Loss: 0.3389 (loss_classifier: 0.097, loss_box_reg: 0.197, loss_objectness: 0.008, loss_rpn_box_reg: 0.038)
+    Batch [200/247] Loss: 0.4830 (loss_classifier: 0.139, loss_box_reg: 0.279, loss_objectness: 0.020, loss_rpn_box_reg: 0.045)
+    Batch [210/247] Loss: 0.4133 (loss_classifier: 0.113, loss_box_reg: 0.217, loss_objectness: 0.020, loss_rpn_box_reg: 0.064)
+    Batch [220/247] Loss: 0.4617 (loss_classifier: 0.137, loss_box_reg: 0.219, loss_objectness: 0.019, loss_rpn_box_reg: 0.087)
+    Batch [230/247] Loss: 0.4092 (loss_classifier: 0.098, loss_box_reg: 0.218, loss_objectness: 0.010, loss_rpn_box_reg: 0.084)
+    Batch [240/247] Loss: 0.3171 (loss_classifier: 0.109, loss_box_reg: 0.160, loss_objectness: 0.016, loss_rpn_box_reg: 0.032)
+  Train Loss: 0.3877
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.14s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.93s).
+Accumulating evaluation results...
+DONE (t=0.10s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.607
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.870
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.649
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.553
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.783
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.425
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.119
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.636
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.673
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.630
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.818
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.437
+  Val mAP@[.50:.95]: 0.6072
+  Val AP@.50:        0.8702
+  ✓ Saved best checkpoint (mAP=0.6072)
+
+Epoch [8/15] (lr=0.002761)
+    Batch [10/247] Loss: 0.3135 (loss_classifier: 0.093, loss_box_reg: 0.156, loss_objectness: 0.008, loss_rpn_box_reg: 0.057)
+    Batch [20/247] Loss: 0.3580 (loss_classifier: 0.105, loss_box_reg: 0.205, loss_objectness: 0.011, loss_rpn_box_reg: 0.037)
+    Batch [30/247] Loss: 0.2763 (loss_classifier: 0.088, loss_box_reg: 0.155, loss_objectness: 0.009, loss_rpn_box_reg: 0.024)
+    Batch [40/247] Loss: 0.4804 (loss_classifier: 0.104, loss_box_reg: 0.166, loss_objectness: 0.017, loss_rpn_box_reg: 0.194)
+    Batch [50/247] Loss: 0.3393 (loss_classifier: 0.092, loss_box_reg: 0.189, loss_objectness: 0.016, loss_rpn_box_reg: 0.042)
+    Batch [60/247] Loss: 0.3724 (loss_classifier: 0.110, loss_box_reg: 0.213, loss_objectness: 0.011, loss_rpn_box_reg: 0.038)
+    Batch [70/247] Loss: 0.4215 (loss_classifier: 0.119, loss_box_reg: 0.219, loss_objectness: 0.017, loss_rpn_box_reg: 0.066)
+    Batch [80/247] Loss: 0.2972 (loss_classifier: 0.087, loss_box_reg: 0.160, loss_objectness: 0.018, loss_rpn_box_reg: 0.033)
+    Batch [90/247] Loss: 0.3451 (loss_classifier: 0.106, loss_box_reg: 0.181, loss_objectness: 0.012, loss_rpn_box_reg: 0.046)
+    Batch [100/247] Loss: 0.3949 (loss_classifier: 0.097, loss_box_reg: 0.182, loss_objectness: 0.028, loss_rpn_box_reg: 0.088)
+    Batch [110/247] Loss: 0.4022 (loss_classifier: 0.109, loss_box_reg: 0.218, loss_objectness: 0.011, loss_rpn_box_reg: 0.065)
+    Batch [120/247] Loss: 0.3393 (loss_classifier: 0.109, loss_box_reg: 0.182, loss_objectness: 0.007, loss_rpn_box_reg: 0.041)
+    Batch [130/247] Loss: 0.2893 (loss_classifier: 0.082, loss_box_reg: 0.145, loss_objectness: 0.012, loss_rpn_box_reg: 0.050)
+    Batch [140/247] Loss: 0.3300 (loss_classifier: 0.096, loss_box_reg: 0.177, loss_objectness: 0.011, loss_rpn_box_reg: 0.046)
+    Batch [150/247] Loss: 0.1987 (loss_classifier: 0.054, loss_box_reg: 0.104, loss_objectness: 0.004, loss_rpn_box_reg: 0.036)
+    Batch [160/247] Loss: 0.3684 (loss_classifier: 0.091, loss_box_reg: 0.212, loss_objectness: 0.014, loss_rpn_box_reg: 0.052)
+    Batch [170/247] Loss: 0.5098 (loss_classifier: 0.153, loss_box_reg: 0.243, loss_objectness: 0.012, loss_rpn_box_reg: 0.102)
+    Batch [180/247] Loss: 0.3795 (loss_classifier: 0.121, loss_box_reg: 0.196, loss_objectness: 0.008, loss_rpn_box_reg: 0.055)
+    Batch [190/247] Loss: 0.2114 (loss_classifier: 0.067, loss_box_reg: 0.114, loss_objectness: 0.013, loss_rpn_box_reg: 0.017)
+    Batch [200/247] Loss: 0.3223 (loss_classifier: 0.086, loss_box_reg: 0.175, loss_objectness: 0.011, loss_rpn_box_reg: 0.050)
+    Batch [210/247] Loss: 0.3018 (loss_classifier: 0.105, loss_box_reg: 0.144, loss_objectness: 0.012, loss_rpn_box_reg: 0.041)
+    Batch [220/247] Loss: 0.2705 (loss_classifier: 0.077, loss_box_reg: 0.149, loss_objectness: 0.010, loss_rpn_box_reg: 0.035)
+    Batch [230/247] Loss: 0.2913 (loss_classifier: 0.091, loss_box_reg: 0.157, loss_objectness: 0.013, loss_rpn_box_reg: 0.031)
+    Batch [240/247] Loss: 0.3736 (loss_classifier: 0.126, loss_box_reg: 0.191, loss_objectness: 0.013, loss_rpn_box_reg: 0.043)
+  Train Loss: 0.3583
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.91s).
+Accumulating evaluation results...
+DONE (t=0.10s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.615
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.873
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.663
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.561
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.787
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.533
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.119
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.644
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.679
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.636
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.823
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.545
+  Val mAP@[.50:.95]: 0.6146
+  Val AP@.50:        0.8732
+  ✓ Saved best checkpoint (mAP=0.6146)
+
+Epoch [9/15] (lr=0.002239)
+    Batch [10/247] Loss: 0.2799 (loss_classifier: 0.090, loss_box_reg: 0.148, loss_objectness: 0.012, loss_rpn_box_reg: 0.030)
+    Batch [20/247] Loss: 0.2841 (loss_classifier: 0.074, loss_box_reg: 0.145, loss_objectness: 0.010, loss_rpn_box_reg: 0.055)
+    Batch [30/247] Loss: 0.3665 (loss_classifier: 0.118, loss_box_reg: 0.194, loss_objectness: 0.011, loss_rpn_box_reg: 0.043)
+    Batch [40/247] Loss: 0.3587 (loss_classifier: 0.111, loss_box_reg: 0.173, loss_objectness: 0.022, loss_rpn_box_reg: 0.053)
+    Batch [50/247] Loss: 0.2624 (loss_classifier: 0.076, loss_box_reg: 0.150, loss_objectness: 0.009, loss_rpn_box_reg: 0.027)
+    Batch [60/247] Loss: 0.3365 (loss_classifier: 0.093, loss_box_reg: 0.171, loss_objectness: 0.022, loss_rpn_box_reg: 0.049)
+    Batch [70/247] Loss: 0.3101 (loss_classifier: 0.096, loss_box_reg: 0.152, loss_objectness: 0.023, loss_rpn_box_reg: 0.040)
+    Batch [80/247] Loss: 0.2289 (loss_classifier: 0.073, loss_box_reg: 0.120, loss_objectness: 0.015, loss_rpn_box_reg: 0.020)
+    Batch [90/247] Loss: 0.3543 (loss_classifier: 0.094, loss_box_reg: 0.187, loss_objectness: 0.012, loss_rpn_box_reg: 0.061)
+    Batch [100/247] Loss: 0.3596 (loss_classifier: 0.117, loss_box_reg: 0.184, loss_objectness: 0.011, loss_rpn_box_reg: 0.048)
+    Batch [110/247] Loss: 0.3446 (loss_classifier: 0.107, loss_box_reg: 0.178, loss_objectness: 0.009, loss_rpn_box_reg: 0.050)
+    Batch [120/247] Loss: 0.3169 (loss_classifier: 0.093, loss_box_reg: 0.171, loss_objectness: 0.011, loss_rpn_box_reg: 0.042)
+    Batch [130/247] Loss: 0.3161 (loss_classifier: 0.097, loss_box_reg: 0.167, loss_objectness: 0.013, loss_rpn_box_reg: 0.040)
+    Batch [140/247] Loss: 0.2576 (loss_classifier: 0.070, loss_box_reg: 0.135, loss_objectness: 0.014, loss_rpn_box_reg: 0.039)
+    Batch [150/247] Loss: 0.3901 (loss_classifier: 0.128, loss_box_reg: 0.190, loss_objectness: 0.017, loss_rpn_box_reg: 0.055)
+    Batch [160/247] Loss: 0.2621 (loss_classifier: 0.069, loss_box_reg: 0.130, loss_objectness: 0.025, loss_rpn_box_reg: 0.039)
+    Batch [170/247] Loss: 0.2716 (loss_classifier: 0.076, loss_box_reg: 0.160, loss_objectness: 0.008, loss_rpn_box_reg: 0.028)
+    Batch [180/247] Loss: 0.2637 (loss_classifier: 0.081, loss_box_reg: 0.153, loss_objectness: 0.007, loss_rpn_box_reg: 0.022)
+    Batch [190/247] Loss: 0.3236 (loss_classifier: 0.084, loss_box_reg: 0.159, loss_objectness: 0.017, loss_rpn_box_reg: 0.064)
+    Batch [200/247] Loss: 0.2640 (loss_classifier: 0.072, loss_box_reg: 0.138, loss_objectness: 0.022, loss_rpn_box_reg: 0.032)
+    Batch [210/247] Loss: 0.3309 (loss_classifier: 0.089, loss_box_reg: 0.181, loss_objectness: 0.012, loss_rpn_box_reg: 0.049)
+    Batch [220/247] Loss: 0.3509 (loss_classifier: 0.111, loss_box_reg: 0.165, loss_objectness: 0.016, loss_rpn_box_reg: 0.058)
+    Batch [230/247] Loss: 0.3390 (loss_classifier: 0.091, loss_box_reg: 0.203, loss_objectness: 0.016, loss_rpn_box_reg: 0.029)
+    Batch [240/247] Loss: 0.3100 (loss_classifier: 0.091, loss_box_reg: 0.174, loss_objectness: 0.012, loss_rpn_box_reg: 0.033)
+  Train Loss: 0.3299
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.92s).
+Accumulating evaluation results...
+DONE (t=0.10s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.627
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.885
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.669
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.575
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.791
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.433
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.122
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.657
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.690
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.647
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.829
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.445
+  Val mAP@[.50:.95]: 0.6271
+  Val AP@.50:        0.8846
+  ✓ Saved best checkpoint (mAP=0.6271)
+
+Epoch [10/15] (lr=0.001727)
+    Batch [10/247] Loss: 0.3650 (loss_classifier: 0.096, loss_box_reg: 0.205, loss_objectness: 0.012, loss_rpn_box_reg: 0.053)
+    Batch [20/247] Loss: 0.2770 (loss_classifier: 0.062, loss_box_reg: 0.135, loss_objectness: 0.019, loss_rpn_box_reg: 0.061)
+    Batch [30/247] Loss: 0.3275 (loss_classifier: 0.102, loss_box_reg: 0.158, loss_objectness: 0.018, loss_rpn_box_reg: 0.050)
+    Batch [40/247] Loss: 0.3301 (loss_classifier: 0.075, loss_box_reg: 0.151, loss_objectness: 0.022, loss_rpn_box_reg: 0.082)
+    Batch [50/247] Loss: 0.2324 (loss_classifier: 0.077, loss_box_reg: 0.119, loss_objectness: 0.005, loss_rpn_box_reg: 0.031)
+    Batch [60/247] Loss: 0.3482 (loss_classifier: 0.085, loss_box_reg: 0.198, loss_objectness: 0.020, loss_rpn_box_reg: 0.045)
+    Batch [70/247] Loss: 0.3257 (loss_classifier: 0.072, loss_box_reg: 0.151, loss_objectness: 0.007, loss_rpn_box_reg: 0.095)
+    Batch [80/247] Loss: 0.2241 (loss_classifier: 0.066, loss_box_reg: 0.129, loss_objectness: 0.009, loss_rpn_box_reg: 0.020)
+    Batch [90/247] Loss: 0.3933 (loss_classifier: 0.108, loss_box_reg: 0.181, loss_objectness: 0.039, loss_rpn_box_reg: 0.065)
+    Batch [100/247] Loss: 0.3636 (loss_classifier: 0.100, loss_box_reg: 0.224, loss_objectness: 0.007, loss_rpn_box_reg: 0.032)
+    Batch [110/247] Loss: 0.3508 (loss_classifier: 0.097, loss_box_reg: 0.183, loss_objectness: 0.014, loss_rpn_box_reg: 0.057)
+    Batch [120/247] Loss: 0.3368 (loss_classifier: 0.107, loss_box_reg: 0.189, loss_objectness: 0.006, loss_rpn_box_reg: 0.034)
+    Batch [130/247] Loss: 0.3169 (loss_classifier: 0.096, loss_box_reg: 0.167, loss_objectness: 0.016, loss_rpn_box_reg: 0.038)
+    Batch [140/247] Loss: 0.2146 (loss_classifier: 0.063, loss_box_reg: 0.114, loss_objectness: 0.009, loss_rpn_box_reg: 0.029)
+    Batch [150/247] Loss: 0.4415 (loss_classifier: 0.147, loss_box_reg: 0.225, loss_objectness: 0.013, loss_rpn_box_reg: 0.056)
+    Batch [160/247] Loss: 0.3830 (loss_classifier: 0.117, loss_box_reg: 0.196, loss_objectness: 0.024, loss_rpn_box_reg: 0.046)
+    Batch [170/247] Loss: 0.3135 (loss_classifier: 0.080, loss_box_reg: 0.160, loss_objectness: 0.014, loss_rpn_box_reg: 0.060)
+    Batch [180/247] Loss: 0.2524 (loss_classifier: 0.070, loss_box_reg: 0.133, loss_objectness: 0.007, loss_rpn_box_reg: 0.043)
+    Batch [190/247] Loss: 0.4047 (loss_classifier: 0.097, loss_box_reg: 0.226, loss_objectness: 0.014, loss_rpn_box_reg: 0.068)
+    Batch [200/247] Loss: 0.2367 (loss_classifier: 0.068, loss_box_reg: 0.132, loss_objectness: 0.017, loss_rpn_box_reg: 0.020)
+    Batch [210/247] Loss: 0.2174 (loss_classifier: 0.058, loss_box_reg: 0.115, loss_objectness: 0.014, loss_rpn_box_reg: 0.031)
+    Batch [220/247] Loss: 0.2013 (loss_classifier: 0.057, loss_box_reg: 0.111, loss_objectness: 0.021, loss_rpn_box_reg: 0.012)
+    Batch [230/247] Loss: 0.2999 (loss_classifier: 0.083, loss_box_reg: 0.154, loss_objectness: 0.012, loss_rpn_box_reg: 0.051)
+    Batch [240/247] Loss: 0.2930 (loss_classifier: 0.093, loss_box_reg: 0.163, loss_objectness: 0.007, loss_rpn_box_reg: 0.030)
+  Train Loss: 0.3047
+loading annotations into memory...
+Done (t=0.17s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.90s).
+Accumulating evaluation results...
+DONE (t=0.10s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.637
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.887
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.686
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.584
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.799
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.690
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.123
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.665
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.698
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.654
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.835
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.702
+  Val mAP@[.50:.95]: 0.6371
+  Val AP@.50:        0.8873
+  ✓ Saved best checkpoint (mAP=0.6371)
+
+Epoch [11/15] (lr=0.001250)
+    Batch [10/247] Loss: 0.3088 (loss_classifier: 0.115, loss_box_reg: 0.142, loss_objectness: 0.019, loss_rpn_box_reg: 0.034)
+    Batch [20/247] Loss: 0.2239 (loss_classifier: 0.066, loss_box_reg: 0.122, loss_objectness: 0.012, loss_rpn_box_reg: 0.025)
+    Batch [30/247] Loss: 0.1840 (loss_classifier: 0.054, loss_box_reg: 0.111, loss_objectness: 0.006, loss_rpn_box_reg: 0.013)
+    Batch [40/247] Loss: 0.2975 (loss_classifier: 0.063, loss_box_reg: 0.163, loss_objectness: 0.015, loss_rpn_box_reg: 0.057)
+    Batch [50/247] Loss: 0.2299 (loss_classifier: 0.062, loss_box_reg: 0.139, loss_objectness: 0.004, loss_rpn_box_reg: 0.025)
+    Batch [60/247] Loss: 0.2653 (loss_classifier: 0.078, loss_box_reg: 0.144, loss_objectness: 0.010, loss_rpn_box_reg: 0.033)
+    Batch [70/247] Loss: 0.3002 (loss_classifier: 0.078, loss_box_reg: 0.177, loss_objectness: 0.005, loss_rpn_box_reg: 0.040)
+    Batch [80/247] Loss: 0.2441 (loss_classifier: 0.060, loss_box_reg: 0.149, loss_objectness: 0.006, loss_rpn_box_reg: 0.029)
+    Batch [90/247] Loss: 0.3065 (loss_classifier: 0.090, loss_box_reg: 0.148, loss_objectness: 0.012, loss_rpn_box_reg: 0.056)
+    Batch [100/247] Loss: 0.2733 (loss_classifier: 0.094, loss_box_reg: 0.144, loss_objectness: 0.008, loss_rpn_box_reg: 0.027)
+    Batch [110/247] Loss: 0.1728 (loss_classifier: 0.048, loss_box_reg: 0.084, loss_objectness: 0.014, loss_rpn_box_reg: 0.027)
+    Batch [120/247] Loss: 0.3380 (loss_classifier: 0.102, loss_box_reg: 0.167, loss_objectness: 0.018, loss_rpn_box_reg: 0.051)
+    Batch [130/247] Loss: 0.3453 (loss_classifier: 0.080, loss_box_reg: 0.190, loss_objectness: 0.034, loss_rpn_box_reg: 0.042)
+    Batch [140/247] Loss: 0.2330 (loss_classifier: 0.076, loss_box_reg: 0.114, loss_objectness: 0.012, loss_rpn_box_reg: 0.031)
+    Batch [150/247] Loss: 0.2922 (loss_classifier: 0.080, loss_box_reg: 0.140, loss_objectness: 0.008, loss_rpn_box_reg: 0.064)
+    Batch [160/247] Loss: 0.2432 (loss_classifier: 0.072, loss_box_reg: 0.131, loss_objectness: 0.009, loss_rpn_box_reg: 0.032)
+    Batch [170/247] Loss: 0.2954 (loss_classifier: 0.096, loss_box_reg: 0.158, loss_objectness: 0.008, loss_rpn_box_reg: 0.033)
+    Batch [180/247] Loss: 0.2669 (loss_classifier: 0.071, loss_box_reg: 0.151, loss_objectness: 0.005, loss_rpn_box_reg: 0.040)
+    Batch [190/247] Loss: 0.3193 (loss_classifier: 0.125, loss_box_reg: 0.148, loss_objectness: 0.008, loss_rpn_box_reg: 0.039)
+    Batch [200/247] Loss: 0.2553 (loss_classifier: 0.070, loss_box_reg: 0.124, loss_objectness: 0.027, loss_rpn_box_reg: 0.033)
+    Batch [210/247] Loss: 0.2119 (loss_classifier: 0.071, loss_box_reg: 0.115, loss_objectness: 0.003, loss_rpn_box_reg: 0.024)
+    Batch [220/247] Loss: 0.3519 (loss_classifier: 0.082, loss_box_reg: 0.172, loss_objectness: 0.008, loss_rpn_box_reg: 0.090)
+    Batch [230/247] Loss: 0.2424 (loss_classifier: 0.069, loss_box_reg: 0.152, loss_objectness: 0.004, loss_rpn_box_reg: 0.018)
+    Batch [240/247] Loss: 0.3131 (loss_classifier: 0.068, loss_box_reg: 0.164, loss_objectness: 0.017, loss_rpn_box_reg: 0.064)
+  Train Loss: 0.2825
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.81s).
+Accumulating evaluation results...
+DONE (t=0.09s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.648
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.892
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.695
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.597
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.810
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.791
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.125
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.673
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.706
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.665
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.843
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.802
+  Val mAP@[.50:.95]: 0.6479
+  Val AP@.50:        0.8922
+  ✓ Saved best checkpoint (mAP=0.6479)
+
+Epoch [12/15] (lr=0.000827)
+    Batch [10/247] Loss: 0.2359 (loss_classifier: 0.065, loss_box_reg: 0.124, loss_objectness: 0.010, loss_rpn_box_reg: 0.037)
+    Batch [20/247] Loss: 0.3066 (loss_classifier: 0.112, loss_box_reg: 0.146, loss_objectness: 0.006, loss_rpn_box_reg: 0.043)
+    Batch [30/247] Loss: 0.3393 (loss_classifier: 0.074, loss_box_reg: 0.168, loss_objectness: 0.006, loss_rpn_box_reg: 0.091)
+    Batch [40/247] Loss: 0.2768 (loss_classifier: 0.079, loss_box_reg: 0.159, loss_objectness: 0.013, loss_rpn_box_reg: 0.026)
+    Batch [50/247] Loss: 0.2447 (loss_classifier: 0.081, loss_box_reg: 0.144, loss_objectness: 0.003, loss_rpn_box_reg: 0.017)
+    Batch [60/247] Loss: 0.2484 (loss_classifier: 0.092, loss_box_reg: 0.127, loss_objectness: 0.008, loss_rpn_box_reg: 0.022)
+    Batch [70/247] Loss: 0.2083 (loss_classifier: 0.053, loss_box_reg: 0.116, loss_objectness: 0.005, loss_rpn_box_reg: 0.034)
+    Batch [80/247] Loss: 0.2067 (loss_classifier: 0.058, loss_box_reg: 0.111, loss_objectness: 0.013, loss_rpn_box_reg: 0.025)
+    Batch [90/247] Loss: 0.1833 (loss_classifier: 0.058, loss_box_reg: 0.098, loss_objectness: 0.007, loss_rpn_box_reg: 0.020)
+    Batch [100/247] Loss: 0.2995 (loss_classifier: 0.111, loss_box_reg: 0.157, loss_objectness: 0.010, loss_rpn_box_reg: 0.022)
+    Batch [110/247] Loss: 0.2893 (loss_classifier: 0.071, loss_box_reg: 0.170, loss_objectness: 0.009, loss_rpn_box_reg: 0.038)
+    Batch [120/247] Loss: 0.2928 (loss_classifier: 0.093, loss_box_reg: 0.153, loss_objectness: 0.010, loss_rpn_box_reg: 0.037)
+    Batch [130/247] Loss: 0.2469 (loss_classifier: 0.087, loss_box_reg: 0.130, loss_objectness: 0.008, loss_rpn_box_reg: 0.022)
+    Batch [140/247] Loss: 0.3182 (loss_classifier: 0.091, loss_box_reg: 0.149, loss_objectness: 0.006, loss_rpn_box_reg: 0.072)
+    Batch [150/247] Loss: 0.2278 (loss_classifier: 0.058, loss_box_reg: 0.109, loss_objectness: 0.002, loss_rpn_box_reg: 0.059)
+    Batch [160/247] Loss: 0.2935 (loss_classifier: 0.083, loss_box_reg: 0.156, loss_objectness: 0.016, loss_rpn_box_reg: 0.039)
+    Batch [170/247] Loss: 0.3149 (loss_classifier: 0.082, loss_box_reg: 0.182, loss_objectness: 0.013, loss_rpn_box_reg: 0.038)
+    Batch [180/247] Loss: 0.2851 (loss_classifier: 0.092, loss_box_reg: 0.148, loss_objectness: 0.015, loss_rpn_box_reg: 0.030)
+    Batch [190/247] Loss: 0.2953 (loss_classifier: 0.078, loss_box_reg: 0.165, loss_objectness: 0.010, loss_rpn_box_reg: 0.042)
+    Batch [200/247] Loss: 0.2705 (loss_classifier: 0.089, loss_box_reg: 0.141, loss_objectness: 0.006, loss_rpn_box_reg: 0.035)
+    Batch [210/247] Loss: 0.4121 (loss_classifier: 0.082, loss_box_reg: 0.169, loss_objectness: 0.010, loss_rpn_box_reg: 0.151)
+    Batch [220/247] Loss: 0.3020 (loss_classifier: 0.083, loss_box_reg: 0.163, loss_objectness: 0.015, loss_rpn_box_reg: 0.042)
+    Batch [230/247] Loss: 0.2674 (loss_classifier: 0.074, loss_box_reg: 0.162, loss_objectness: 0.005, loss_rpn_box_reg: 0.026)
+    Batch [240/247] Loss: 0.2619 (loss_classifier: 0.069, loss_box_reg: 0.155, loss_objectness: 0.008, loss_rpn_box_reg: 0.030)
+  Train Loss: 0.2658
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.79s).
+Accumulating evaluation results...
+DONE (t=0.09s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.654
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.893
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.707
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.602
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.811
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.545
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.126
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.677
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.711
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.669
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.845
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.555
+  Val mAP@[.50:.95]: 0.6537
+  Val AP@.50:        0.8929
+  ✓ Saved best checkpoint (mAP=0.6537)
+
+Epoch [13/15] (lr=0.000477)
+    Batch [10/247] Loss: 0.2686 (loss_classifier: 0.077, loss_box_reg: 0.139, loss_objectness: 0.005, loss_rpn_box_reg: 0.047)
+    Batch [20/247] Loss: 0.2206 (loss_classifier: 0.077, loss_box_reg: 0.108, loss_objectness: 0.011, loss_rpn_box_reg: 0.025)
+    Batch [30/247] Loss: 0.3077 (loss_classifier: 0.100, loss_box_reg: 0.150, loss_objectness: 0.018, loss_rpn_box_reg: 0.039)
+    Batch [40/247] Loss: 0.2292 (loss_classifier: 0.066, loss_box_reg: 0.137, loss_objectness: 0.002, loss_rpn_box_reg: 0.024)
+    Batch [50/247] Loss: 0.3445 (loss_classifier: 0.092, loss_box_reg: 0.178, loss_objectness: 0.019, loss_rpn_box_reg: 0.056)
+    Batch [60/247] Loss: 0.2763 (loss_classifier: 0.074, loss_box_reg: 0.137, loss_objectness: 0.016, loss_rpn_box_reg: 0.049)
+    Batch [70/247] Loss: 0.2522 (loss_classifier: 0.073, loss_box_reg: 0.138, loss_objectness: 0.013, loss_rpn_box_reg: 0.028)
+    Batch [80/247] Loss: 0.2718 (loss_classifier: 0.082, loss_box_reg: 0.128, loss_objectness: 0.021, loss_rpn_box_reg: 0.041)
+    Batch [90/247] Loss: 0.2269 (loss_classifier: 0.067, loss_box_reg: 0.115, loss_objectness: 0.005, loss_rpn_box_reg: 0.039)
+    Batch [100/247] Loss: 0.2256 (loss_classifier: 0.055, loss_box_reg: 0.132, loss_objectness: 0.015, loss_rpn_box_reg: 0.024)
+    Batch [110/247] Loss: 0.2277 (loss_classifier: 0.067, loss_box_reg: 0.133, loss_objectness: 0.006, loss_rpn_box_reg: 0.021)
+    Batch [120/247] Loss: 0.2072 (loss_classifier: 0.068, loss_box_reg: 0.115, loss_objectness: 0.007, loss_rpn_box_reg: 0.017)
+    Batch [130/247] Loss: 0.3265 (loss_classifier: 0.079, loss_box_reg: 0.200, loss_objectness: 0.015, loss_rpn_box_reg: 0.033)
+    Batch [140/247] Loss: 0.3151 (loss_classifier: 0.096, loss_box_reg: 0.174, loss_objectness: 0.007, loss_rpn_box_reg: 0.038)
+    Batch [150/247] Loss: 0.4086 (loss_classifier: 0.105, loss_box_reg: 0.173, loss_objectness: 0.017, loss_rpn_box_reg: 0.113)
+    Batch [160/247] Loss: 0.2525 (loss_classifier: 0.078, loss_box_reg: 0.134, loss_objectness: 0.012, loss_rpn_box_reg: 0.028)
+    Batch [170/247] Loss: 0.1779 (loss_classifier: 0.062, loss_box_reg: 0.099, loss_objectness: 0.003, loss_rpn_box_reg: 0.014)
+    Batch [180/247] Loss: 0.1905 (loss_classifier: 0.059, loss_box_reg: 0.106, loss_objectness: 0.005, loss_rpn_box_reg: 0.021)
+    Batch [190/247] Loss: 0.3224 (loss_classifier: 0.087, loss_box_reg: 0.168, loss_objectness: 0.008, loss_rpn_box_reg: 0.060)
+    Batch [200/247] Loss: 0.2309 (loss_classifier: 0.076, loss_box_reg: 0.113, loss_objectness: 0.010, loss_rpn_box_reg: 0.031)
+    Batch [210/247] Loss: 0.2120 (loss_classifier: 0.058, loss_box_reg: 0.122, loss_objectness: 0.007, loss_rpn_box_reg: 0.025)
+    Batch [220/247] Loss: 0.2628 (loss_classifier: 0.069, loss_box_reg: 0.146, loss_objectness: 0.017, loss_rpn_box_reg: 0.031)
+    Batch [230/247] Loss: 0.2729 (loss_classifier: 0.081, loss_box_reg: 0.138, loss_objectness: 0.025, loss_rpn_box_reg: 0.029)
+    Batch [240/247] Loss: 0.2324 (loss_classifier: 0.065, loss_box_reg: 0.133, loss_objectness: 0.008, loss_rpn_box_reg: 0.026)
+  Train Loss: 0.2514
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.15s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.81s).
+Accumulating evaluation results...
+DONE (t=0.09s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.654
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.894
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.706
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.604
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.810
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.446
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.126
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.677
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.712
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.670
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.846
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.457
+  Val mAP@[.50:.95]: 0.6544
+  Val AP@.50:        0.8942
+  ✓ Saved best checkpoint (mAP=0.6544)
+
+Epoch [14/15] (lr=0.000216)
+    Batch [10/247] Loss: 0.3197 (loss_classifier: 0.100, loss_box_reg: 0.165, loss_objectness: 0.019, loss_rpn_box_reg: 0.036)
+    Batch [20/247] Loss: 0.2409 (loss_classifier: 0.074, loss_box_reg: 0.130, loss_objectness: 0.016, loss_rpn_box_reg: 0.022)
+    Batch [30/247] Loss: 0.2449 (loss_classifier: 0.073, loss_box_reg: 0.143, loss_objectness: 0.005, loss_rpn_box_reg: 0.025)
+    Batch [40/247] Loss: 0.2765 (loss_classifier: 0.083, loss_box_reg: 0.159, loss_objectness: 0.014, loss_rpn_box_reg: 0.021)
+    Batch [50/247] Loss: 0.2379 (loss_classifier: 0.067, loss_box_reg: 0.123, loss_objectness: 0.004, loss_rpn_box_reg: 0.044)
+    Batch [60/247] Loss: 0.2747 (loss_classifier: 0.086, loss_box_reg: 0.144, loss_objectness: 0.021, loss_rpn_box_reg: 0.023)
+    Batch [70/247] Loss: 0.2071 (loss_classifier: 0.061, loss_box_reg: 0.126, loss_objectness: 0.004, loss_rpn_box_reg: 0.016)
+    Batch [80/247] Loss: 0.1818 (loss_classifier: 0.064, loss_box_reg: 0.094, loss_objectness: 0.004, loss_rpn_box_reg: 0.020)
+    Batch [90/247] Loss: 0.2153 (loss_classifier: 0.059, loss_box_reg: 0.128, loss_objectness: 0.011, loss_rpn_box_reg: 0.017)
+    Batch [100/247] Loss: 0.1633 (loss_classifier: 0.056, loss_box_reg: 0.091, loss_objectness: 0.003, loss_rpn_box_reg: 0.014)
+    Batch [110/247] Loss: 0.2085 (loss_classifier: 0.055, loss_box_reg: 0.127, loss_objectness: 0.003, loss_rpn_box_reg: 0.024)
+    Batch [120/247] Loss: 0.2403 (loss_classifier: 0.076, loss_box_reg: 0.124, loss_objectness: 0.010, loss_rpn_box_reg: 0.031)
+    Batch [130/247] Loss: 0.2968 (loss_classifier: 0.072, loss_box_reg: 0.178, loss_objectness: 0.006, loss_rpn_box_reg: 0.041)
+    Batch [140/247] Loss: 0.2896 (loss_classifier: 0.081, loss_box_reg: 0.164, loss_objectness: 0.009, loss_rpn_box_reg: 0.035)
+    Batch [150/247] Loss: 0.1940 (loss_classifier: 0.050, loss_box_reg: 0.110, loss_objectness: 0.009, loss_rpn_box_reg: 0.025)
+    Batch [160/247] Loss: 0.2438 (loss_classifier: 0.068, loss_box_reg: 0.145, loss_objectness: 0.009, loss_rpn_box_reg: 0.022)
+    Batch [170/247] Loss: 0.1769 (loss_classifier: 0.059, loss_box_reg: 0.102, loss_objectness: 0.008, loss_rpn_box_reg: 0.008)
+    Batch [180/247] Loss: 0.2833 (loss_classifier: 0.075, loss_box_reg: 0.170, loss_objectness: 0.004, loss_rpn_box_reg: 0.034)
+    Batch [190/247] Loss: 0.3150 (loss_classifier: 0.100, loss_box_reg: 0.165, loss_objectness: 0.012, loss_rpn_box_reg: 0.038)
+    Batch [200/247] Loss: 0.3015 (loss_classifier: 0.091, loss_box_reg: 0.163, loss_objectness: 0.013, loss_rpn_box_reg: 0.034)
+    Batch [210/247] Loss: 0.3079 (loss_classifier: 0.099, loss_box_reg: 0.144, loss_objectness: 0.011, loss_rpn_box_reg: 0.053)
+    Batch [220/247] Loss: 0.2400 (loss_classifier: 0.074, loss_box_reg: 0.142, loss_objectness: 0.005, loss_rpn_box_reg: 0.019)
+    Batch [230/247] Loss: 0.2236 (loss_classifier: 0.071, loss_box_reg: 0.116, loss_objectness: 0.011, loss_rpn_box_reg: 0.026)
+    Batch [240/247] Loss: 0.2141 (loss_classifier: 0.054, loss_box_reg: 0.120, loss_objectness: 0.006, loss_rpn_box_reg: 0.034)
+  Train Loss: 0.2441
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.79s).
+Accumulating evaluation results...
+DONE (t=0.09s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.658
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.895
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.712
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.607
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.814
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.446
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.127
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.681
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.714
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.673
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.847
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.458
+  Val mAP@[.50:.95]: 0.6577
+  Val AP@.50:        0.8945
+  ✓ Saved best checkpoint (mAP=0.6577)
+
+Epoch [15/15] (lr=0.000055)
+    Batch [10/247] Loss: 0.2045 (loss_classifier: 0.069, loss_box_reg: 0.099, loss_objectness: 0.006, loss_rpn_box_reg: 0.031)
+    Batch [20/247] Loss: 0.2793 (loss_classifier: 0.076, loss_box_reg: 0.160, loss_objectness: 0.003, loss_rpn_box_reg: 0.041)
+    Batch [30/247] Loss: 0.2869 (loss_classifier: 0.092, loss_box_reg: 0.147, loss_objectness: 0.013, loss_rpn_box_reg: 0.034)
+    Batch [40/247] Loss: 0.2541 (loss_classifier: 0.081, loss_box_reg: 0.125, loss_objectness: 0.009, loss_rpn_box_reg: 0.039)
+    Batch [50/247] Loss: 0.3170 (loss_classifier: 0.085, loss_box_reg: 0.165, loss_objectness: 0.012, loss_rpn_box_reg: 0.055)
+    Batch [60/247] Loss: 0.1931 (loss_classifier: 0.059, loss_box_reg: 0.102, loss_objectness: 0.009, loss_rpn_box_reg: 0.023)
+    Batch [70/247] Loss: 0.2321 (loss_classifier: 0.076, loss_box_reg: 0.136, loss_objectness: 0.004, loss_rpn_box_reg: 0.016)
+    Batch [80/247] Loss: 0.2207 (loss_classifier: 0.074, loss_box_reg: 0.109, loss_objectness: 0.015, loss_rpn_box_reg: 0.023)
+    Batch [90/247] Loss: 0.2030 (loss_classifier: 0.061, loss_box_reg: 0.104, loss_objectness: 0.017, loss_rpn_box_reg: 0.020)
+    Batch [100/247] Loss: 0.1962 (loss_classifier: 0.064, loss_box_reg: 0.104, loss_objectness: 0.011, loss_rpn_box_reg: 0.017)
+    Batch [110/247] Loss: 0.1721 (loss_classifier: 0.063, loss_box_reg: 0.095, loss_objectness: 0.002, loss_rpn_box_reg: 0.012)
+    Batch [120/247] Loss: 0.2357 (loss_classifier: 0.056, loss_box_reg: 0.138, loss_objectness: 0.011, loss_rpn_box_reg: 0.031)
+    Batch [130/247] Loss: 0.2074 (loss_classifier: 0.063, loss_box_reg: 0.122, loss_objectness: 0.004, loss_rpn_box_reg: 0.018)
+    Batch [140/247] Loss: 0.2491 (loss_classifier: 0.061, loss_box_reg: 0.139, loss_objectness: 0.018, loss_rpn_box_reg: 0.032)
+    Batch [150/247] Loss: 0.2830 (loss_classifier: 0.089, loss_box_reg: 0.147, loss_objectness: 0.012, loss_rpn_box_reg: 0.035)
+    Batch [160/247] Loss: 0.1799 (loss_classifier: 0.060, loss_box_reg: 0.089, loss_objectness: 0.011, loss_rpn_box_reg: 0.020)
+    Batch [170/247] Loss: 0.2108 (loss_classifier: 0.063, loss_box_reg: 0.118, loss_objectness: 0.010, loss_rpn_box_reg: 0.020)
+    Batch [180/247] Loss: 0.2081 (loss_classifier: 0.070, loss_box_reg: 0.106, loss_objectness: 0.011, loss_rpn_box_reg: 0.022)
+    Batch [190/247] Loss: 0.1876 (loss_classifier: 0.061, loss_box_reg: 0.101, loss_objectness: 0.005, loss_rpn_box_reg: 0.021)
+    Batch [200/247] Loss: 0.2626 (loss_classifier: 0.080, loss_box_reg: 0.149, loss_objectness: 0.003, loss_rpn_box_reg: 0.030)
+    Batch [210/247] Loss: 0.2038 (loss_classifier: 0.065, loss_box_reg: 0.115, loss_objectness: 0.004, loss_rpn_box_reg: 0.020)
+    Batch [220/247] Loss: 0.2247 (loss_classifier: 0.064, loss_box_reg: 0.131, loss_objectness: 0.005, loss_rpn_box_reg: 0.025)
+    Batch [230/247] Loss: 0.3293 (loss_classifier: 0.108, loss_box_reg: 0.167, loss_objectness: 0.019, loss_rpn_box_reg: 0.035)
+    Batch [240/247] Loss: 0.2590 (loss_classifier: 0.078, loss_box_reg: 0.152, loss_objectness: 0.008, loss_rpn_box_reg: 0.022)
+  Train Loss: 0.2404
+loading annotations into memory...
+Done (t=0.14s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.81s).
+Accumulating evaluation results...
+DONE (t=0.09s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.659
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.895
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.711
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.608
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.815
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.449
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.127
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.683
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.715
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.674
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.848
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.459
+  Val mAP@[.50:.95]: 0.6590
+  Val AP@.50:        0.8949
+  ✓ Saved best checkpoint (mAP=0.6590)
+
+Training complete. Best mAP@[.50:.95]: 0.6590
